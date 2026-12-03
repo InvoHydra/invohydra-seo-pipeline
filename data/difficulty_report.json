@@ -1,58 +1,50 @@
 {
   "surviving_keywords": [
-    "ai vat gst compliance businesses",
-    "ai accounting gst compliance india key uses",
-    "ai gst eliminating manual errors compliance accuracy",
-    "ai powered gst compliance reducing tax risks",
-    "scale business with ai powered gst invoice automation",
-    "how ai reshapes gst compliance indian enterprises",
-    "ai e invoice compliance software automate regulatory compliance",
-    "how ai revolutionizes gst compliance india",
-    "real time data validation ai reduces gst errors",
-    "ai match purchase sales invoices gst returns",
-    "ai powered system automate gst invoice processing compliance verification",
-    "ai technology manage gst compliance data inconsistencies",
-    "ai driven invohydra automates gst compliant invoicing",
-    "simplifying gst compliance with ai driven bookkeeping software",
-    "error free filing ai powered gst validation"
+    "real time invoice tracking india",
+    "how to reduce dso with invoice automation",
+    "best practices for invoice status monitoring",
+    "invoice tracking and cash flow management",
+    "benefits of real time invoice visibility",
+    "invoice automation for small business india",
+    "improve cash flow with invoice reminders",
+    "guide to automated payment reminders india",
+    "real time invoicing workflow automation",
+    "invoice reminder cadence best practices",
+    "using automation to accelerate invoice collections",
+    "invoice tracking tools for msme india",
+    "real time invoice reconciliation process",
+    "tips for faster invoice payments india",
+    "automated invoice payment reminders",
+    "invoice status tracking features comparison",
+    "how to track invoice payment progress"
   ],
   "passed": [
-    "ai vat gst compliance businesses",
-    "ai accounting gst compliance india key uses",
-    "ai gst eliminating manual errors compliance accuracy",
-    "ai powered gst compliance reducing tax risks",
-    "scale business with ai powered gst invoice automation",
-    "how ai reshapes gst compliance indian enterprises",
-    "ai e invoice compliance software automate regulatory compliance",
-    "how ai revolutionizes gst compliance india",
-    "real time data validation ai reduces gst errors",
-    "ai match purchase sales invoices gst returns",
-    "ai powered system automate gst invoice processing compliance verification",
-    "ai technology manage gst compliance data inconsistencies",
-    "ai driven invohydra automates gst compliant invoicing",
-    "simplifying gst compliance with ai driven bookkeeping software",
-    "error free filing ai powered gst validation"
+    "real time invoice tracking india",
+    "how to reduce dso with invoice automation",
+    "best practices for invoice status monitoring",
+    "invoice tracking and cash flow management",
+    "benefits of real time invoice visibility",
+    "invoice automation for small business india",
+    "improve cash flow with invoice reminders",
+    "guide to automated payment reminders india",
+    "real time invoicing workflow automation",
+    "invoice reminder cadence best practices",
+    "using automation to accelerate invoice collections",
+    "invoice tracking tools for msme india",
+    "real time invoice reconciliation process",
+    "tips for faster invoice payments india"
   ],
-  "maybe": [],
-  "failed": [],
+  "maybe": [
+    "automated invoice payment reminders",
+    "invoice status tracking features comparison",
+    "how to track invoice payment progress"
+  ],
+  "failed": [
+    "steps to set up automated invoice reminders"
+  ],
   "full_report": [
     {
-      "keyword": "ai vat gst compliance businesses",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "taxilla.com",
-        "vatupdate.com",
-        "vatcalc.com",
-        "carajput.com",
-        "cygnet.one"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "ai accounting gst compliance india key uses",
+      "keyword": "real time invoice tracking india",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
@@ -60,121 +52,49 @@
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "ledgers.cloud",
         "tallysolutions.com",
-        "linkedin.com",
-        "taxilla.com",
-        "gstcopilot.in"
+        "peakflo.co",
+        "ebillity.com",
+        "blog.hyperbots.com",
+        "mybillbook.in"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "ai gst eliminating manual errors compliance accuracy",
+      "keyword": "automated invoice payment reminders",
+      "verdict": "MAYBE",
+      "score": 6,
+      "tier1_hits": [
+        "zoho.com",
+        "tallysolutions.com"
+      ],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "zoho.com",
+        "n8n.io",
+        "invoiceoffice.com",
+        "help.productive.io",
+        "tallysolutions.com"
+      ],
+      "reason": "Moderate competition (score=6). Tier 1 domains present: zoho.com, tallysolutions.com. Winnable with strong content."
+    },
+    {
+      "keyword": "how to reduce dso with invoice automation",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "taxone.vyapar.com",
-        "flowone.in",
-        "cac.net.in",
-        "optotax.com",
-        "researchgate.net"
+        "versapay.com",
+        "trevipay.com",
+        "paystand.com",
+        "montopay.com",
+        "myndsolution.com"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "ai powered gst compliance reducing tax risks",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "cac.net.in",
-        "softtrust.com",
-        "ledgers.cloud",
-        "researchgate.net",
-        "ey.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "scale business with ai powered gst invoice automation",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "invohydra.com",
-        "smartledger.ai",
-        "khatabilling.com",
-        "pazy.io",
-        "cygnet.one"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "how ai reshapes gst compliance indian enterprises",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "cygnet.one",
-        "gstcopilot.in",
-        "linkedin.com",
-        "rasid.in",
-        "blog.saginfotech.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "ai e invoice compliance software automate regulatory compliance",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "acarp-edu.org",
-        "sepfust.com",
-        "nimbles2p.com",
-        "youtube.com",
-        "tjc-group.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "how ai revolutionizes gst compliance india",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "gstcopilot.in",
-        "rasid.in",
-        "taxilla.com",
-        "ey.com",
-        "researchgate.net"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "real time data validation ai reduces gst errors",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "ledgers.cloud",
-        "taxone.vyapar.com",
-        "hisabkitab.co",
-        "invohydra.com",
-        "linkedin.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "ai match purchase sales invoices gst returns",
+      "keyword": "best practices for invoice status monitoring",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
@@ -182,63 +102,115 @@
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "ledgers.cloud",
-        "taxone.vyapar.com",
-        "apragya.ai",
-        "smartledger.ai",
-        "linkedin.com"
+        "highradius.com",
+        "bill.com",
+        "linkedin.com",
+        "adobe.com",
+        "procurify.com"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "ai powered system automate gst invoice processing compliance verification",
+      "keyword": "invoice tracking and cash flow management",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "irjmets.com",
-        "atlas.kpmg.com",
-        "taxilla.com",
+        "highradius.com",
+        "invoiceoffice.com",
+        "ignitespot.com",
+        "allianz-trade.com",
+        "wise.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "steps to set up automated invoice reminders",
+      "verdict": "FAIL",
+      "score": 9,
+      "tier1_hits": [
+        "quickbooks.intuit.com",
+        "tallysolutions.com",
+        "zoho.com"
+      ],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "central.xero.com",
+        "quickbooks.intuit.com",
+        "invoicera.com",
+        "invoicequick.com",
+        "tallysolutions.com"
+      ],
+      "reason": "Too competitive (score=9). Tier 1 giants: quickbooks.intuit.com, tallysolutions.com, zoho.com. Unlikely to rank page 1."
+    },
+    {
+      "keyword": "benefits of real time invoice visibility",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "justbilling.in",
+        "linkedin.com",
+        "getyooz.com",
+        "brex.com",
+        "quickreceivable.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "invoice automation for small business india",
+      "verdict": "PASS",
+      "score": 1,
+      "tier1_hits": [],
+      "tier2_hits": [
+        "g2.com"
+      ],
+      "top_5_domains": [
+        "worksbuddy.ai",
+        "g2.com",
+        "marketplace.microsoft.com",
+        "envoicely.in",
+        "deskera.com"
+      ],
+      "reason": "Low authority presence (score=1). Winnable with quality content."
+    },
+    {
+      "keyword": "improve cash flow with invoice reminders",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "resolutai.com",
         "facebook.com",
-        "ledgers.cloud"
+        "emagia.com",
+        "baranovassociates.co.uk",
+        "commbank.com.au"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "ai technology manage gst compliance data inconsistencies",
-      "verdict": "PASS",
-      "score": 3,
+      "keyword": "invoice status tracking features comparison",
+      "verdict": "MAYBE",
+      "score": 6,
       "tier1_hits": [
-        "taxguru.in"
+        "tallysolutions.com",
+        "zoho.com"
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "aigrants.in",
-        "tallyatcloud.com",
-        "linkedin.com",
-        "iaraedu.com",
-        "taxguru.in"
+        "tallysolutions.com",
+        "worksbuddy.ai",
+        "hyperbots.com",
+        "billdu.com",
+        "zoho.com"
       ],
-      "reason": "Low authority presence (score=3). Winnable with quality content."
+      "reason": "Moderate competition (score=6). Tier 1 domains present: tallysolutions.com, zoho.com. Winnable with strong content."
     },
     {
-      "keyword": "ai driven invohydra automates gst compliant invoicing",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "invohydra.com",
-        "invohydra.com",
-        "invohydra.com",
-        "udyogbook.in",
-        "invoiceai.tech"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "simplifying gst compliance with ai driven bookkeeping software",
+      "keyword": "guide to automated payment reminders india",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
@@ -246,26 +218,121 @@
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "ledgers.cloud",
-        "taxone.vyapar.com",
-        "ey.com",
         "tallysolutions.com",
-        "smartledger.ai"
+        "rocketpay.co.in",
+        "bucksbuddy.in",
+        "cleartouch.in",
+        "acemagick.com"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "error free filing ai powered gst validation",
+      "keyword": "real time invoicing workflow automation",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "flowone.in",
-        "taxone.vyapar.com",
-        "softtrust.com",
-        "hisabkitab.co",
-        "assuriksolutions.com"
+        "innowise.com",
+        "myndsolution.com",
+        "growexx.com",
+        "febno.com",
+        "aonflow.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "how to track invoice payment progress",
+      "verdict": "MAYBE",
+      "score": 6,
+      "tier1_hits": [
+        "zoho.com",
+        "tallysolutions.com"
+      ],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "invoiceoffice.com",
+        "zoho.com",
+        "highradius.com",
+        "wise.com",
+        "hyperbots.com"
+      ],
+      "reason": "Moderate competition (score=6). Tier 1 domains present: zoho.com, tallysolutions.com. Winnable with strong content."
+    },
+    {
+      "keyword": "invoice reminder cadence best practices",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "usetimebook.com",
+        "autochase.app",
+        "linkedin.com",
+        "support.cadencecalendar.com",
+        "esker.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "using automation to accelerate invoice collections",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "artsyltech.com",
+        "blueprism.com",
+        "ledgerup.ai",
+        "linkedin.com",
+        "dost.io"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "invoice tracking tools for msme india",
+      "verdict": "PASS",
+      "score": 3,
+      "tier1_hits": [
+        "tallysolutions.com"
+      ],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "tallysolutions.com",
+        "billoxy.in",
+        "finifi.io",
+        "elitemindz.co",
+        "msmeconnect.in"
+      ],
+      "reason": "Low authority presence (score=3). Winnable with quality content."
+    },
+    {
+      "keyword": "real time invoice reconciliation process",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "taxilla.com",
+        "invoicecloud.net",
+        "business.amazon.com",
+        "hyperbots.com",
+        "paper.id"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "tips for faster invoice payments india",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "nimbles2p.com",
+        "invoiceninja.com",
+        "gopareto.com",
+        "community.atlassian.com",
+        "miraclesurat.in"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     }

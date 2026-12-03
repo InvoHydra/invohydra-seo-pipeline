@@ -1,42 +1,36 @@
 {
   "clusters": [
     {
-      "hub_topic": "AI-powered GST compliance and error reduction",
-      "demand": "High",
-      "intent": "Informational",
-      "product_fit_rationale": "InvoHydra provides automated tax calculations, smart GST billing, real‑time sync and AI‑assistant features that eliminate manual errors, ensure accurate GST filing and reduce tax risks, directly matching the AI‑driven compliance queries.",
-      "keywords": [
-        "ai vat gst compliance businesses",
-        "ai accounting gst compliance india key uses",
-        "ai gst eliminating manual errors compliance accuracy",
-        "ai powered gst compliance reducing tax risks",
-        "how ai reshapes gst compliance indian enterprises",
-        "how ai revolutionizes gst compliance india",
-        "ai technology manage gst compliance data inconsistencies",
-        "simplifying gst compliance with ai driven bookkeeping software",
-        "error free filing ai powered gst validation"
-      ]
-    },
-    {
-      "hub_topic": "AI-driven GST invoice automation",
+      "hub_topic": "Real-time invoice tracking and visibility",
       "demand": "High",
       "intent": "Transactional",
-      "product_fit_rationale": "The platform supports e‑invoicing generation, automated tax calculations, invoice validation, IRN automation and smart invoice management, enabling AI‑powered end‑to‑end GST invoice creation and processing as described in these searches.",
+      "product_fit_rationale": "Supported features such as real_time_payment_tracking, invoice_status_tracking, smart_invoice_management, real_time_sync, and invoice_reporting_automation enable instant visibility of invoice status, reconciliation, and cash‑flow insights, matching the search intent for real‑time tracking tools in India.",
       "keywords": [
-        "scale business with ai powered gst invoice automation",
-        "ai e invoice compliance software automate regulatory compliance",
-        "ai match purchase sales invoices gst returns",
-        "ai powered system automate gst invoice processing compliance verification",
-        "ai driven invohydra automates gst compliant invoicing"
+        "real time invoice tracking india",
+        "best practices for invoice status monitoring",
+        "invoice tracking and cash flow management",
+        "benefits of real time invoice visibility",
+        "real time invoicing workflow automation",
+        "invoice tracking tools for msme india",
+        "real time invoice reconciliation process",
+        "invoice status tracking features comparison",
+        "how to track invoice payment progress"
       ]
     },
     {
-      "hub_topic": "Real‑time AI GST data validation",
-      "demand": "Medium",
-      "intent": "Informational",
-      "product_fit_rationale": "InvoHydra’s real‑time sync, invoice validation and automated tax calculation engine provide instant GST data checks, aligning with queries about AI reducing GST errors through live validation.",
+      "hub_topic": "Automated invoice reminders and payment acceleration",
+      "demand": "High",
+      "intent": "Transactional",
+      "product_fit_rationale": "Features like automated_payment_reminders, auto_reminders, smart_billing_automation, invoice_automation, and cash‑flow management directly address automated reminder cadence, DSO reduction, and faster collections, aligning with queries about invoice reminders and payment acceleration.",
       "keywords": [
-        "real time data validation ai reduces gst errors"
+        "how to reduce dso with invoice automation",
+        "invoice automation for small business india",
+        "improve cash flow with invoice reminders",
+        "guide to automated payment reminders india",
+        "invoice reminder cadence best practices",
+        "using automation to accelerate invoice collections",
+        "tips for faster invoice payments india",
+        "automated invoice payment reminders"
       ]
     }
   ],
