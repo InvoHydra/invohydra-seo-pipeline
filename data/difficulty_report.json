@@ -1,50 +1,65 @@
 {
   "surviving_keywords": [
-    "real time invoice tracking india",
-    "how to reduce dso with invoice automation",
-    "best practices for invoice status monitoring",
-    "invoice tracking and cash flow management",
-    "benefits of real time invoice visibility",
-    "invoice automation for small business india",
-    "improve cash flow with invoice reminders",
-    "guide to automated payment reminders india",
-    "real time invoicing workflow automation",
-    "invoice reminder cadence best practices",
-    "using automation to accelerate invoice collections",
-    "invoice tracking tools for msme india",
-    "real time invoice reconciliation process",
-    "tips for faster invoice payments india",
-    "automated invoice payment reminders",
-    "invoice status tracking features comparison",
-    "how to track invoice payment progress"
+    "how to choose gst billing software small business india",
+    "why registered business needs gst billing software",
+    "gst billing headache solution indian businesses",
+    "gst billing software small businesses india 2026",
+    "why gst billing software game changer indian small businesses",
+    "top billing software options small business 2025",
+    "smart gst billing software simplifies tax filing",
+    "how to simplify gst tax compliance invoicing indian businesses",
+    "best gst billing software small business india 2026",
+    "automatic cgst sgst igst computation gst billing software",
+    "how to select right gst billing software india",
+    "instant gst billing live analytics indian msmes",
+    "smart gst invoice software billing filing reports",
+    "smart gst tds compliance webinar india",
+    "accurate gst billing reporting to avoid compliance issues",
+    "what to check before choosing gst billing software",
+    "top billing software options small business india gst compliance"
   ],
   "passed": [
-    "real time invoice tracking india",
-    "how to reduce dso with invoice automation",
-    "best practices for invoice status monitoring",
-    "invoice tracking and cash flow management",
-    "benefits of real time invoice visibility",
-    "invoice automation for small business india",
-    "improve cash flow with invoice reminders",
-    "guide to automated payment reminders india",
-    "real time invoicing workflow automation",
-    "invoice reminder cadence best practices",
-    "using automation to accelerate invoice collections",
-    "invoice tracking tools for msme india",
-    "real time invoice reconciliation process",
-    "tips for faster invoice payments india"
+    "how to choose gst billing software small business india",
+    "why registered business needs gst billing software",
+    "gst billing headache solution indian businesses",
+    "gst billing software small businesses india 2026",
+    "why gst billing software game changer indian small businesses",
+    "top billing software options small business 2025",
+    "smart gst billing software simplifies tax filing",
+    "how to simplify gst tax compliance invoicing indian businesses",
+    "best gst billing software small business india 2026",
+    "automatic cgst sgst igst computation gst billing software",
+    "how to select right gst billing software india",
+    "instant gst billing live analytics indian msmes",
+    "smart gst invoice software billing filing reports",
+    "smart gst tds compliance webinar india",
+    "accurate gst billing reporting to avoid compliance issues",
+    "what to check before choosing gst billing software"
   ],
   "maybe": [
-    "automated invoice payment reminders",
-    "invoice status tracking features comparison",
-    "how to track invoice payment progress"
+    "top billing software options small business india gst compliance"
   ],
   "failed": [
-    "steps to set up automated invoice reminders"
+    "comprehensive gst billing software tax calculation"
   ],
   "full_report": [
     {
-      "keyword": "real time invoice tracking india",
+      "keyword": "how to choose gst billing software small business india",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "busy.in",
+        "astrastudio.in",
+        "vedbill.com",
+        "easy-gst.in",
+        "smaket.ai"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "why registered business needs gst billing software",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
@@ -52,49 +67,63 @@
       ],
       "tier2_hits": [],
       "top_5_domains": [
+        "alignbooks.com",
+        "billoxy.in",
         "tallysolutions.com",
-        "peakflo.co",
-        "ebillity.com",
-        "blog.hyperbots.com",
-        "mybillbook.in"
+        "thefastbill.com",
+        "hostbooks.com"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "automated invoice payment reminders",
-      "verdict": "MAYBE",
-      "score": 6,
-      "tier1_hits": [
-        "zoho.com",
-        "tallysolutions.com"
-      ],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "zoho.com",
-        "n8n.io",
-        "invoiceoffice.com",
-        "help.productive.io",
-        "tallysolutions.com"
-      ],
-      "reason": "Moderate competition (score=6). Tier 1 domains present: zoho.com, tallysolutions.com. Winnable with strong content."
-    },
-    {
-      "keyword": "how to reduce dso with invoice automation",
+      "keyword": "gst billing headache solution indian businesses",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "versapay.com",
-        "trevipay.com",
-        "paystand.com",
-        "montopay.com",
-        "myndsolution.com"
+        "mylekkha.com",
+        "facebook.com",
+        "webtirety.com",
+        "astrastudio.in",
+        "tax-ease.in"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "best practices for invoice status monitoring",
+      "keyword": "gst billing software small businesses india 2026",
+      "verdict": "PASS",
+      "score": 3,
+      "tier1_hits": [
+        "zoho.com"
+      ],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "hisabkitab.co",
+        "vyaparapp.in",
+        "zoho.com",
+        "dadabilling.com",
+        "linkedin.com"
+      ],
+      "reason": "Low authority presence (score=3). Winnable with quality content."
+    },
+    {
+      "keyword": "why gst billing software game changer indian small businesses",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "smartbillbook.com",
+        "realkeeper.in",
+        "quora.com",
+        "khatabilling.com",
+        "instagram.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "top billing software options small business 2025",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
@@ -102,115 +131,50 @@
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "highradius.com",
-        "bill.com",
-        "linkedin.com",
-        "adobe.com",
-        "procurify.com"
+        "salesforce.com",
+        "logicerp.com",
+        "gopareto.com",
+        "khatabilling.com",
+        "enrollsy.com"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "invoice tracking and cash flow management",
+      "keyword": "smart gst billing software simplifies tax filing",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "highradius.com",
-        "invoiceoffice.com",
-        "ignitespot.com",
-        "allianz-trade.com",
-        "wise.com"
+        "optechsoft.com",
+        "margcompusoft.com",
+        "smartbizindia.com",
+        "smartbilling.in",
+        "taxosmart.com"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "steps to set up automated invoice reminders",
+      "keyword": "comprehensive gst billing software tax calculation",
       "verdict": "FAIL",
       "score": 9,
       "tier1_hits": [
-        "quickbooks.intuit.com",
+        "zoho.com",
         "tallysolutions.com",
-        "zoho.com"
+        "cleartax.in"
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "central.xero.com",
-        "quickbooks.intuit.com",
-        "invoicera.com",
-        "invoicequick.com",
-        "tallysolutions.com"
-      ],
-      "reason": "Too competitive (score=9). Tier 1 giants: quickbooks.intuit.com, tallysolutions.com, zoho.com. Unlikely to rank page 1."
-    },
-    {
-      "keyword": "benefits of real time invoice visibility",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "justbilling.in",
-        "linkedin.com",
-        "getyooz.com",
-        "brex.com",
-        "quickreceivable.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "invoice automation for small business india",
-      "verdict": "PASS",
-      "score": 1,
-      "tier1_hits": [],
-      "tier2_hits": [
-        "g2.com"
-      ],
-      "top_5_domains": [
-        "worksbuddy.ai",
-        "g2.com",
-        "marketplace.microsoft.com",
-        "envoicely.in",
-        "deskera.com"
-      ],
-      "reason": "Low authority presence (score=1). Winnable with quality content."
-    },
-    {
-      "keyword": "improve cash flow with invoice reminders",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "resolutai.com",
-        "facebook.com",
-        "emagia.com",
-        "baranovassociates.co.uk",
-        "commbank.com.au"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "invoice status tracking features comparison",
-      "verdict": "MAYBE",
-      "score": 6,
-      "tier1_hits": [
+        "zoho.com",
         "tallysolutions.com",
-        "zoho.com"
+        "cleartax.in",
+        "perimattic.com",
+        "themunim.com"
       ],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "tallysolutions.com",
-        "worksbuddy.ai",
-        "hyperbots.com",
-        "billdu.com",
-        "zoho.com"
-      ],
-      "reason": "Moderate competition (score=6). Tier 1 domains present: tallysolutions.com, zoho.com. Winnable with strong content."
+      "reason": "Too competitive (score=9). Tier 1 giants: zoho.com, tallysolutions.com, cleartax.in. Unlikely to rank page 1."
     },
     {
-      "keyword": "guide to automated payment reminders india",
+      "keyword": "how to simplify gst tax compliance invoicing indian businesses",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
@@ -218,79 +182,67 @@
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "tallysolutions.com",
-        "rocketpay.co.in",
-        "bucksbuddy.in",
-        "cleartouch.in",
-        "acemagick.com"
-      ],
-      "reason": "Low authority presence (score=3). Winnable with quality content."
-    },
-    {
-      "keyword": "real time invoicing workflow automation",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "innowise.com",
         "myndsolution.com",
-        "growexx.com",
-        "febno.com",
-        "aonflow.com"
+        "linkedin.com",
+        "zybra.in",
+        "optotax.com",
+        "wowpe.in"
+      ],
+      "reason": "Low authority presence (score=3). Winnable with quality content."
+    },
+    {
+      "keyword": "best gst billing software small business india 2026",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "hisabkitab.co",
+        "vyaparapp.in",
+        "linkedin.com",
+        "dadabilling.com",
+        "os-books.com"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "how to track invoice payment progress",
-      "verdict": "MAYBE",
-      "score": 6,
+      "keyword": "automatic cgst sgst igst computation gst billing software",
+      "verdict": "PASS",
+      "score": 3,
       "tier1_hits": [
-        "zoho.com",
         "tallysolutions.com"
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "invoiceoffice.com",
-        "zoho.com",
-        "highradius.com",
-        "wise.com",
-        "hyperbots.com"
+        "apps.microsoft.com",
+        "vinimay.sharda.co.in",
+        "billing.inputtax.in",
+        "retailwhizz.com",
+        "tallysolutions.com"
       ],
-      "reason": "Moderate competition (score=6). Tier 1 domains present: zoho.com, tallysolutions.com. Winnable with strong content."
+      "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "invoice reminder cadence best practices",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
+      "keyword": "top billing software options small business india gst compliance",
+      "verdict": "MAYBE",
+      "score": 4,
+      "tier1_hits": [
+        "cleartax.in"
+      ],
+      "tier2_hits": [
+        "profitbooks.net"
+      ],
       "top_5_domains": [
-        "usetimebook.com",
-        "autochase.app",
-        "linkedin.com",
-        "support.cadencecalendar.com",
-        "esker.com"
+        "mybillbook.in",
+        "retailwhizz.com",
+        "cleartax.in",
+        "profitbooks.net",
+        "ledgerx.biz"
       ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+      "reason": "Moderate competition (score=4). Tier 1 domains present: cleartax.in | Tier 2 domains present: profitbooks.net. Winnable with strong content."
     },
     {
-      "keyword": "using automation to accelerate invoice collections",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "artsyltech.com",
-        "blueprism.com",
-        "ledgerup.ai",
-        "linkedin.com",
-        "dost.io"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "invoice tracking tools for msme india",
+      "keyword": "how to select right gst billing software india",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
@@ -299,40 +251,85 @@
       "tier2_hits": [],
       "top_5_domains": [
         "tallysolutions.com",
-        "billoxy.in",
-        "finifi.io",
-        "elitemindz.co",
-        "msmeconnect.in"
+        "webledger.ai",
+        "laabamone.com",
+        "perimattic.com",
+        "aksharafinalytics.com"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "real time invoice reconciliation process",
+      "keyword": "instant gst billing live analytics indian msmes",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "taxilla.com",
-        "invoicecloud.net",
-        "business.amazon.com",
-        "hyperbots.com",
-        "paper.id"
+        "invohydra.com",
+        "billoxy.in",
+        "sleekbill.com",
+        "facebook.com",
+        "khatabilling.com"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "tips for faster invoice payments india",
+      "keyword": "smart gst invoice software billing filing reports",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "nimbles2p.com",
-        "invoiceninja.com",
-        "gopareto.com",
-        "community.atlassian.com",
-        "miraclesurat.in"
+        "smartbillbook.com",
+        "vedbill.com",
+        "invoice.elveysys.com",
+        "smartbillbook.com",
+        "facebook.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "smart gst tds compliance webinar india",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "kdksoftware.com",
+        "tallyeducation.com",
+        "youtube.com",
+        "figmentglobal.com",
+        "hamidssmartlearninghub.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "accurate gst billing reporting to avoid compliance issues",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "smvchambers.com",
+        "gimbooks.com",
+        "casansaar.com",
+        "gimbooks.com",
+        "pctechmag.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "what to check before choosing gst billing software",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "webledger.ai",
+        "vinimay.sharda.co.in",
+        "blinkbill.in",
+        "busy.in",
+        "effyventure.com"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     }

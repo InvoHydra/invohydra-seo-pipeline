@@ -1,36 +1,52 @@
 {
   "clusters": [
     {
-      "hub_topic": "Real-time invoice tracking and visibility",
+      "hub_topic": "Choosing GST billing software for Indian small businesses",
       "demand": "High",
       "intent": "Transactional",
-      "product_fit_rationale": "Supported features such as real_time_payment_tracking, invoice_status_tracking, smart_invoice_management, real_time_sync, and invoice_reporting_automation enable instant visibility of invoice status, reconciliation, and cash‑flow insights, matching the search intent for real‑time tracking tools in India.",
+      "product_fit_rationale": "InvoHydra provides smart_gst_billing, automatic_tax_calculations, gst_compliance, multi_currency_billing, branded_templates and real_time_business_dashboard, all of which address the key criteria small businesses evaluate when selecting a GST billing solution.",
       "keywords": [
-        "real time invoice tracking india",
-        "best practices for invoice status monitoring",
-        "invoice tracking and cash flow management",
-        "benefits of real time invoice visibility",
-        "real time invoicing workflow automation",
-        "invoice tracking tools for msme india",
-        "real time invoice reconciliation process",
-        "invoice status tracking features comparison",
-        "how to track invoice payment progress"
+        "how to choose gst billing software small business india",
+        "gst billing software small businesses india 2026",
+        "top billing software options small business 2025",
+        "best gst billing software small business india 2026",
+        "how to select right gst billing software india",
+        "what to check before choosing gst billing software",
+        "top billing software options small business india gst compliance"
       ]
     },
     {
-      "hub_topic": "Automated invoice reminders and payment acceleration",
-      "demand": "High",
-      "intent": "Transactional",
-      "product_fit_rationale": "Features like automated_payment_reminders, auto_reminders, smart_billing_automation, invoice_automation, and cash‑flow management directly address automated reminder cadence, DSO reduction, and faster collections, aligning with queries about invoice reminders and payment acceleration.",
+      "hub_topic": "Benefits and pain‑point relief of GST billing software",
+      "demand": "Medium",
+      "intent": "Informational",
+      "product_fit_rationale": "Features such as smart_gst_billing, automatic_tax_calculations, reports_and_analytics, real_time_business_dashboard and gst_invoice_generation eliminate manual headaches, simplify tax filing and improve compliance for Indian businesses.",
       "keywords": [
-        "how to reduce dso with invoice automation",
-        "invoice automation for small business india",
-        "improve cash flow with invoice reminders",
-        "guide to automated payment reminders india",
-        "invoice reminder cadence best practices",
-        "using automation to accelerate invoice collections",
-        "tips for faster invoice payments india",
-        "automated invoice payment reminders"
+        "why registered business needs gst billing software",
+        "gst billing headache solution indian businesses",
+        "why gst billing software game changer indian small businesses",
+        "smart gst billing software simplifies tax filing",
+        "how to simplify gst tax compliance invoicing indian businesses"
+      ]
+    },
+    {
+      "hub_topic": "Automation of tax calculation, TDS and invoice reporting",
+      "demand": "Medium",
+      "intent": "Informational",
+      "product_fit_rationale": "InvoHydra’s automatic_tax_calculations, tds_tcs_management, invoice_reporting_automation and smart_invoice_reports automate CGST/SGST/IGST computation, TDS compliance and generate ready‑to‑file GST reports.",
+      "keywords": [
+        "automatic cgst sgst igst computation gst billing software",
+        "smart gst tds compliance webinar india",
+        "smart gst invoice software billing filing reports"
+      ]
+    },
+    {
+      "hub_topic": "Live analytics and real‑time GST reporting",
+      "demand": "Medium",
+      "intent": "Informational",
+      "product_fit_rationale": "The platform offers real_time_business_dashboard, reports_and_analytics, instant_sharing and real_time_sales_updates, giving MSMEs live visibility into billing performance and compliance metrics.",
+      "keywords": [
+        "instant gst billing live analytics indian msmes",
+        "accurate gst billing reporting to avoid compliance issues"
       ]
     }
   ],
