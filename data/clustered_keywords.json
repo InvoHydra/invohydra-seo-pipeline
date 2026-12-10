@@ -1,52 +1,47 @@
 {
   "clusters": [
     {
-      "hub_topic": "Choosing GST billing software for Indian small businesses",
+      "hub_topic": "GST compliant payroll & attendance invoicing",
       "demand": "High",
       "intent": "Transactional",
-      "product_fit_rationale": "InvoHydra provides smart_gst_billing, automatic_tax_calculations, gst_compliance, multi_currency_billing, branded_templates and real_time_business_dashboard, all of which address the key criteria small businesses evaluate when selecting a GST billing solution.",
+      "product_fit_rationale": "InvoHydra supports GST compliance, automatic tax calculations, GSTIN auto‑fetch, and real‑time invoice generation. Combined with HRMS payroll, attendance_management, and recurring_invoice_profiles, the platform can automate payroll‑related GST invoices, track attendance data, and schedule recurring billing for bonuses or training expenses.",
       "keywords": [
-        "how to choose gst billing software small business india",
-        "gst billing software small businesses india 2026",
-        "top billing software options small business 2025",
-        "best gst billing software small business india 2026",
-        "how to select right gst billing software india",
-        "what to check before choosing gst billing software",
-        "top billing software options small business india gst compliance"
+        "gst compliant invoicing for payroll attendance india",
+        "how to integrate attendance data into gst invoices",
+        "gst invoicing workflow for attendance based salary india",
+        "automate gst invoices with employee attendance tracking",
+        "gst compliant billing for employee training expenses india",
+        "recurring billing for employee performance bonuses gst"
       ]
     },
     {
-      "hub_topic": "Benefits and pain‑point relief of GST billing software",
-      "demand": "Medium",
-      "intent": "Informational",
-      "product_fit_rationale": "Features such as smart_gst_billing, automatic_tax_calculations, reports_and_analytics, real_time_business_dashboard and gst_invoice_generation eliminate manual headaches, simplify tax filing and improve compliance for Indian businesses.",
+      "hub_topic": "GST invoicing for recruitment and HR services",
+      "demand": "High",
+      "intent": "Transactional",
+      "product_fit_rationale": "Features like gst_compliance, gst_invoice_generation, expense_tracking, recruitment_management, client_management, and recurring_invoice_profiles let users generate GST‑compliant invoices for recruitment fees, subscription‑based HR services, and manage recurring billing cycles.",
       "keywords": [
-        "why registered business needs gst billing software",
-        "gst billing headache solution indian businesses",
-        "why gst billing software game changer indian small businesses",
-        "smart gst billing software simplifies tax filing",
-        "how to simplify gst tax compliance invoicing indian businesses"
+        "invoicing software for recruitment fees india",
+        "best practices for gst invoicing of recruitment services",
+        "recurring gst billing for subscription based hr services",
+        "saas invoicing tool for hr and finance integration india"
       ]
     },
     {
-      "hub_topic": "Automation of tax calculation, TDS and invoice reporting",
+      "hub_topic": "GSTIN validation and employee expense invoicing",
       "demand": "Medium",
       "intent": "Informational",
-      "product_fit_rationale": "InvoHydra’s automatic_tax_calculations, tds_tcs_management, invoice_reporting_automation and smart_invoice_reports automate CGST/SGST/IGST computation, TDS compliance and generate ready‑to‑file GST reports.",
+      "product_fit_rationale": "The gstin_auto_fetch capability validates GSTINs instantly, while expense_tracking and automatic_tax_calculations ensure employee expense invoices are GST‑compliant and accurately taxed.",
       "keywords": [
-        "automatic cgst sgst igst computation gst billing software",
-        "smart gst tds compliance webinar india",
-        "smart gst invoice software billing filing reports"
+        "how to validate gstin for employee expense invoices"
       ]
     },
     {
-      "hub_topic": "Live analytics and real‑time GST reporting",
+      "hub_topic": "HR & finance SaaS invoicing integration",
       "demand": "Medium",
-      "intent": "Informational",
-      "product_fit_rationale": "The platform offers real_time_business_dashboard, reports_and_analytics, instant_sharing and real_time_sales_updates, giving MSMEs live visibility into billing performance and compliance metrics.",
+      "intent": "Transactional",
+      "product_fit_rationale": "API access, real_time_sync, multi_device_access, and multi_payment_support enable seamless integration of HR and finance data into a SaaS invoicing platform that also handles GST compliance, automated tax calculations, and recurring billing.",
       "keywords": [
-        "instant gst billing live analytics indian msmes",
-        "accurate gst billing reporting to avoid compliance issues"
+        "saas invoicing tool for hr and finance integration india"
       ]
     }
   ],
