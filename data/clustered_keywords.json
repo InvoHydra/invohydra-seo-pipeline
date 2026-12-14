@@ -1,47 +1,42 @@
 {
   "clusters": [
     {
-      "hub_topic": "GST compliant payroll & attendance invoicing",
+      "hub_topic": "GST Discount Management & Automation",
       "demand": "High",
       "intent": "Transactional",
-      "product_fit_rationale": "InvoHydra supports GST compliance, automatic tax calculations, GSTIN auto‑fetch, and real‑time invoice generation. Combined with HRMS payroll, attendance_management, and recurring_invoice_profiles, the platform can automate payroll‑related GST invoices, track attendance data, and schedule recurring billing for bonuses or training expenses.",
+      "product_fit_rationale": "InvoHydra supports GST discount management, flexible discount models, and smart GST billing. Features like gst_discount_management, flexible_discount_models, smart_gst_billing, and automatic_tax_calculations enable users to create, automate, and apply item‑wise GST discount rules, matching all keywords in this cluster.",
       "keywords": [
-        "gst compliant invoicing for payroll attendance india",
-        "how to integrate attendance data into gst invoices",
-        "gst invoicing workflow for attendance based salary india",
-        "automate gst invoices with employee attendance tracking",
-        "gst compliant billing for employee training expenses india",
-        "recurring billing for employee performance bonuses gst"
+        "flexible discount models gst invoicing",
+        "smart invoicing platform gst discount rules",
+        "flexible gst discount rules for small business",
+        "automate gst discount management",
+        "how to set up gst discount rules",
+        "gst compliant invoicing with discount schemes",
+        "apply item wise discount gst calculation",
+        "smart gst billing module drag and drop logic"
       ]
     },
     {
-      "hub_topic": "GST invoicing for recruitment and HR services",
+      "hub_topic": "Invoice Discounting Guides & Strategies",
       "demand": "High",
-      "intent": "Transactional",
-      "product_fit_rationale": "Features like gst_compliance, gst_invoice_generation, expense_tracking, recruitment_management, client_management, and recurring_invoice_profiles let users generate GST‑compliant invoices for recruitment fees, subscription‑based HR services, and manage recurring billing cycles.",
+      "intent": "Informational",
+      "product_fit_rationale": "While InvoHydra does not label a feature as 'invoice discounting', its comprehensive discount engine (flexible_discount_models, gst_discount_management) and invoice creation tools allow businesses to implement discounting strategies. The platform’s ability to configure discount types and apply them to invoices satisfies the informational queries in this cluster.",
       "keywords": [
-        "invoicing software for recruitment fees india",
-        "best practices for gst invoicing of recruitment services",
-        "recurring gst billing for subscription based hr services",
-        "saas invoicing tool for hr and finance integration india"
+        "invoice discounting meaning types india",
+        "invoice discounting strategies for startups 2025",
+        "benefits of invoice discounting for cash flow",
+        "dynamic discounting process examples pros cons",
+        "purchase invoice discounting guide india",
+        "sales invoice discounting platform comparison"
       ]
     },
     {
-      "hub_topic": "GSTIN validation and employee expense invoicing",
+      "hub_topic": "Dynamic Pricing & Tiered Discount Models",
       "demand": "Medium",
       "intent": "Informational",
-      "product_fit_rationale": "The gstin_auto_fetch capability validates GSTINs instantly, while expense_tracking and automatic_tax_calculations ensure employee expense invoices are GST‑compliant and accurately taxed.",
+      "product_fit_rationale": "InvoHydra offers product_pricing_management and flexible_discount_models, enabling manufacturers and sellers to set tiered pricing and dynamic discount structures. This aligns with queries about dynamic pricing and tiered discounts.",
       "keywords": [
-        "how to validate gstin for employee expense invoices"
-      ]
-    },
-    {
-      "hub_topic": "HR & finance SaaS invoicing integration",
-      "demand": "Medium",
-      "intent": "Transactional",
-      "product_fit_rationale": "API access, real_time_sync, multi_device_access, and multi_payment_support enable seamless integration of HR and finance data into a SaaS invoicing platform that also handles GST compliance, automated tax calculations, and recurring billing.",
-      "keywords": [
-        "saas invoicing tool for hr and finance integration india"
+        "dynamic pricing tiered discounts indian manufacturers"
       ]
     }
   ],

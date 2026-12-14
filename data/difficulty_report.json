@@ -1,38 +1,62 @@
 {
   "surviving_keywords": [
-    "gst compliant invoicing for payroll attendance india",
-    "how to integrate attendance data into gst invoices",
-    "invoicing software for recruitment fees india",
-    "gst invoicing for hr services small business india",
-    "automate gst invoices with employee attendance tracking",
-    "best practices for gst invoicing of recruitment services",
-    "how to validate gstin for employee expense invoices",
-    "saas invoicing tool for hr and finance integration india",
-    "gst invoicing workflow for attendance based salary india",
-    "recurring gst billing for subscription based hr services",
-    "recurring billing for employee performance bonuses gst",
-    "gst compliant billing for employee training expenses india"
+    "flexible discount models gst invoicing",
+    "smart invoicing platform gst discount rules",
+    "dynamic pricing tiered discounts indian manufacturers",
+    "invoice discounting meaning types india",
+    "invoice discounting strategies for startups 2025",
+    "dynamic discounting process examples pros cons",
+    "purchase invoice discounting guide india",
+    "sales invoice discounting platform comparison",
+    "smart gst billing module drag and drop logic",
+    "flexible gst discount rules for small business",
+    "benefits of invoice discounting for cash flow",
+    "automate gst discount management",
+    "how to set up gst discount rules",
+    "gst compliant invoicing with discount schemes",
+    "apply item wise discount gst calculation"
   ],
   "passed": [
-    "gst compliant invoicing for payroll attendance india",
-    "how to integrate attendance data into gst invoices",
-    "invoicing software for recruitment fees india",
-    "gst invoicing for hr services small business india",
-    "automate gst invoices with employee attendance tracking",
-    "best practices for gst invoicing of recruitment services",
-    "how to validate gstin for employee expense invoices",
-    "saas invoicing tool for hr and finance integration india",
-    "gst invoicing workflow for attendance based salary india",
-    "recurring gst billing for subscription based hr services"
+    "flexible discount models gst invoicing",
+    "smart invoicing platform gst discount rules",
+    "dynamic pricing tiered discounts indian manufacturers",
+    "invoice discounting meaning types india",
+    "invoice discounting strategies for startups 2025",
+    "dynamic discounting process examples pros cons",
+    "purchase invoice discounting guide india",
+    "sales invoice discounting platform comparison",
+    "smart gst billing module drag and drop logic",
+    "flexible gst discount rules for small business",
+    "benefits of invoice discounting for cash flow"
   ],
   "maybe": [
-    "recurring billing for employee performance bonuses gst",
-    "gst compliant billing for employee training expenses india"
+    "automate gst discount management",
+    "how to set up gst discount rules",
+    "gst compliant invoicing with discount schemes",
+    "apply item wise discount gst calculation"
   ],
   "failed": [],
   "full_report": [
     {
-      "keyword": "gst compliant invoicing for payroll attendance india",
+      "keyword": "automate gst discount management",
+      "verdict": "MAYBE",
+      "score": 6,
+      "tier1_hits": [
+        "tallysolutions.com",
+        "cleartax.in"
+      ],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "invohydra.com",
+        "tallysolutions.com",
+        "optotax.com",
+        "gstzen.in",
+        "taxilla.com"
+      ],
+      "reason": "Moderate competition (score=6). Tier 1 domains present: tallysolutions.com, cleartax.in. Winnable with strong content."
+    },
+    {
+      "keyword": "flexible discount models gst invoicing",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
@@ -41,192 +65,226 @@
       "tier2_hits": [],
       "top_5_domains": [
         "invohydra.com",
-        "triostack.in",
-        "tallysolutions.com",
-        "zerosuite.in",
-        "tallyvizag.com"
+        "flexipayment.in",
+        "refrens.com",
+        "gstcouncil.gov.in",
+        "dealhub.io"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "how to integrate attendance data into gst invoices",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "taskautomate.io",
-        "thefastbill.com",
-        "avcindia.co.in",
-        "exalixtech.com",
-        "blog.saginfotech.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "invoicing software for recruitment fees india",
+      "keyword": "smart invoicing platform gst discount rules",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
-        "zoho.com"
+        "tallysolutions.com"
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "invoicefree.in",
-        "vyaparapp.in",
-        "finty.in",
-        "zoho.com",
-        "variabl.in"
+        "invohydra.com",
+        "smartbillbook.com",
+        "tallysolutions.com",
+        "vinimay.sharda.co.in",
+        "gstcouncil.gov.in"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "recurring billing for employee performance bonuses gst",
-      "verdict": "MAYBE",
-      "score": 4,
-      "tier1_hits": [
-        "caclubindia.com"
-      ],
-      "tier2_hits": [
-        "livemint.com"
-      ],
-      "top_5_domains": [
-        "bioknox.in",
-        "indianhrm.com",
-        "abshrms.in",
-        "caclubindia.com",
-        "teamengine.io"
-      ],
-      "reason": "Moderate competition (score=4). Tier 1 domains present: caclubindia.com | Tier 2 domains present: livemint.com. Winnable with strong content."
-    },
-    {
-      "keyword": "gst invoicing for hr services small business india",
-      "verdict": "PASS",
-      "score": 1,
-      "tier1_hits": [],
-      "tier2_hits": [
-        "indiafilings.com"
-      ],
-      "top_5_domains": [
-        "invohydra.com",
-        "teamezz.com",
-        "eqmaxtech.com",
-        "billsezy.com",
-        "deskpanda.io"
-      ],
-      "reason": "Low authority presence (score=1). Winnable with quality content."
-    },
-    {
-      "keyword": "automate gst invoices with employee attendance tracking",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "invohydra.com",
-        "edocsmart.com",
-        "easapp.in",
-        "facebook.com",
-        "ijmrset.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "gst compliant billing for employee training expenses india",
+      "keyword": "how to set up gst discount rules",
       "verdict": "MAYBE",
       "score": 6,
       "tier1_hits": [
         "tallysolutions.com",
-        "taxguru.in"
+        "caclubindia.com"
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "savvyhrms.com",
-        "fastfee.in",
+        "gsthero.com",
+        "cbic-gst.gov.in",
+        "hnallp.com",
+        "tax2win.in",
+        "netlawman.co.in"
+      ],
+      "reason": "Moderate competition (score=6). Tier 1 domains present: tallysolutions.com, caclubindia.com. Winnable with strong content."
+    },
+    {
+      "keyword": "dynamic pricing tiered discounts indian manufacturers",
+      "verdict": "PASS",
+      "score": 3,
+      "tier1_hits": [
+        "tallysolutions.com"
+      ],
+      "tier2_hits": [],
+      "top_5_domains": [
         "tallysolutions.com",
-        "scribd.com",
-        "taxguru.in"
+        "dealhub.io",
+        "salesforce.com",
+        "tridenstechnology.com",
+        "linkedin.com"
       ],
-      "reason": "Moderate competition (score=6). Tier 1 domains present: tallysolutions.com, taxguru.in. Winnable with strong content."
+      "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "best practices for gst invoicing of recruitment services",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "gstcouncil.gov.in",
-        "finty.in",
-        "refrens.com",
-        "gstinvoices.in",
-        "dmifinance.in"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "how to validate gstin for employee expense invoices",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "linkedin.com",
-        "invodo.in",
-        "docs.cleartax.in",
-        "einvoice6.gst.gov.in",
-        "aadevo.in"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "saas invoicing tool for hr and finance integration india",
+      "keyword": "invoice discounting meaning types india",
       "verdict": "PASS",
       "score": 1,
       "tier1_hits": [],
       "tier2_hits": [
-        "softwaresuggest.com"
+        "paisabazaar.com"
       ],
       "top_5_domains": [
-        "weekmate.in",
-        "mekari.com",
-        "easexpense.com",
-        "saasfit.ai",
-        "keka.com"
+        "clear.in",
+        "kotak.bank.in",
+        "tatacapital.com",
+        "rxil.in",
+        "m1xchange.com"
       ],
       "reason": "Low authority presence (score=1). Winnable with quality content."
     },
     {
-      "keyword": "gst invoicing workflow for attendance based salary india",
+      "keyword": "invoice discounting strategies for startups 2025",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "facebook.com",
-        "invohydra.com",
-        "elitebilling.in",
-        "taskez.in",
-        "instagram.com"
+        "dripcapital.com",
+        "recurclub.com",
+        "cashflo.io",
+        "credlix.com",
+        "nowcorp.com"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "recurring gst billing for subscription based hr services",
+      "keyword": "dynamic discounting process examples pros cons",
       "verdict": "PASS",
-      "score": 3,
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "clear.in",
+        "apexanalytix.com",
+        "fauree.com",
+        "taulia.com",
+        "credinvoice.in"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "purchase invoice discounting guide india",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "tatacapital.com",
+        "loanframe.com",
+        "ratnaafin.com",
+        "kotak.bank.in",
+        "credable.in"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "sales invoice discounting platform comparison",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "credlix.com",
+        "flexipayment.in",
+        "gripinvest.in",
+        "kotak.bank.in",
+        "recurclub.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "gst compliant invoicing with discount schemes",
+      "verdict": "MAYBE",
+      "score": 6,
       "tier1_hits": [
-        "taxguru.in"
+        "zoho.com",
+        "tallysolutions.com"
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "blog.petpooja.com",
+        "zoho.com",
         "invohydra.com",
-        "desi-erp.in",
-        "taxguru.in",
-        "happay.com"
+        "razorpay.com",
+        "kdksoftware.com",
+        "business.amazon.in"
+      ],
+      "reason": "Moderate competition (score=6). Tier 1 domains present: zoho.com, tallysolutions.com. Winnable with strong content."
+    },
+    {
+      "keyword": "apply item wise discount gst calculation",
+      "verdict": "MAYBE",
+      "score": 7,
+      "tier1_hits": [
+        "tallysolutions.com",
+        "zoho.com"
+      ],
+      "tier2_hits": [
+        "paisabazaar.com"
+      ],
+      "top_5_domains": [
+        "wise.com",
+        "tallysolutions.com",
+        "youtube.com",
+        "paisabazaar.com",
+        "vinimay.sharda.co.in"
+      ],
+      "reason": "Moderate competition (score=7). Tier 1 domains present: tallysolutions.com, zoho.com | Tier 2 domains present: paisabazaar.com. Winnable with strong content."
+    },
+    {
+      "keyword": "smart gst billing module drag and drop logic",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "invohydra.com",
+        "optechsoft.com",
+        "logicerp.com",
+        "tutorial.gst.gov.in",
+        "microsoft.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "flexible gst discount rules for small business",
+      "verdict": "PASS",
+      "score": 3,
+      "tier1_hits": [
+        "tallysolutions.com"
+      ],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "razorpay.com",
+        "hnallp.com",
+        "cbic-gst.gov.in",
+        "smbhav.amazon.in",
+        "gsthero.com"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
+    },
+    {
+      "keyword": "benefits of invoice discounting for cash flow",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "cashflo.io",
+        "kotak.bank.in",
+        "rxil.in",
+        "invoicemart.com",
+        "myndfin.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     }
   ]
 }
