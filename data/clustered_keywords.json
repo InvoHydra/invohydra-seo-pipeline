@@ -1,44 +1,35 @@
 {
   "clusters": [
     {
-      "hub_topic": "GST Discount Management & Automation",
+      "hub_topic": "Invoice Approval Workflow",
       "demand": "High",
       "intent": "Transactional",
-      "product_fit_rationale": "InvoHydra supports GST discount management, flexible discount models, and smart GST billing. Features like gst_discount_management, flexible_discount_models, smart_gst_billing, and automatic_tax_calculations enable users to create, automate, and apply item‑wise GST discount rules, matching all keywords in this cluster.",
+      "product_fit_rationale": "InvoHydra supports real-time approval updates, invoice status tracking, instant PDF downloads, and direct PDF sharing, enabling businesses to set up, automate, and monitor invoice approval processes. Advanced filters and API access allow routing rules based on amount and ERP integration, while GST compliance, audit-ready reporting, and multi‑device access meet Indian SMB requirements.",
       "keywords": [
-        "flexible discount models gst invoicing",
-        "smart invoicing platform gst discount rules",
-        "flexible gst discount rules for small business",
-        "automate gst discount management",
-        "how to set up gst discount rules",
-        "gst compliant invoicing with discount schemes",
-        "apply item wise discount gst calculation",
-        "smart gst billing module drag and drop logic"
-      ]
-    },
-    {
-      "hub_topic": "Invoice Discounting Guides & Strategies",
-      "demand": "High",
-      "intent": "Informational",
-      "product_fit_rationale": "While InvoHydra does not label a feature as 'invoice discounting', its comprehensive discount engine (flexible_discount_models, gst_discount_management) and invoice creation tools allow businesses to implement discounting strategies. The platform’s ability to configure discount types and apply them to invoices satisfies the informational queries in this cluster.",
-      "keywords": [
-        "invoice discounting meaning types india",
-        "invoice discounting strategies for startups 2025",
-        "benefits of invoice discounting for cash flow",
-        "dynamic discounting process examples pros cons",
-        "purchase invoice discounting guide india",
-        "sales invoice discounting platform comparison"
-      ]
-    },
-    {
-      "hub_topic": "Dynamic Pricing & Tiered Discount Models",
-      "demand": "Medium",
-      "intent": "Informational",
-      "product_fit_rationale": "InvoHydra offers product_pricing_management and flexible_discount_models, enabling manufacturers and sellers to set tiered pricing and dynamic discount structures. This aligns with queries about dynamic pricing and tiered discounts.",
-      "keywords": [
-        "dynamic pricing tiered discounts indian manufacturers"
+        "real-time invoice approval workflow",
+        "instant pdf download invoice approval",
+        "accelerate client approvals payments",
+        "automate invoice approval process steps",
+        "invoice approval workflow best practices",
+        "how to set up invoice approval workflow",
+        "invoice approval workflow software features",
+        "invoice approval routing rules based on amount",
+        "reduce invoice approval errors real time",
+        "invoice approval workflow for accounts payable",
+        "step by step invoice approval workflow guide",
+        "invoice approval workflow integration erp",
+        "invoice approval workflow audit ready records",
+        "invoice approval workflow for small business india",
+        "invoice approval workflow compliance gst",
+        "invoice approval workflow instant pdf generation",
+        "invoice approval workflow real time tracking"
       ]
     }
   ],
-  "rejected_keywords": []
+  "rejected_keywords": [
+    {
+      "original": "invoice approval workflow with e signatures",
+      "reason": "Feature 'e signatures' is not listed as a supported capability in the product truth map."
+    }
+  ]
 }

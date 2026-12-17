@@ -1,288 +1,316 @@
 {
   "surviving_keywords": [
-    "flexible discount models gst invoicing",
-    "smart invoicing platform gst discount rules",
-    "dynamic pricing tiered discounts indian manufacturers",
-    "invoice discounting meaning types india",
-    "invoice discounting strategies for startups 2025",
-    "dynamic discounting process examples pros cons",
-    "purchase invoice discounting guide india",
-    "sales invoice discounting platform comparison",
-    "smart gst billing module drag and drop logic",
-    "flexible gst discount rules for small business",
-    "benefits of invoice discounting for cash flow",
-    "automate gst discount management",
-    "how to set up gst discount rules",
-    "gst compliant invoicing with discount schemes",
-    "apply item wise discount gst calculation"
+    "real-time invoice approval workflow",
+    "instant pdf download invoice approval",
+    "accelerate client approvals payments",
+    "automate invoice approval process steps",
+    "invoice approval workflow best practices",
+    "how to set up invoice approval workflow",
+    "invoice approval workflow software features",
+    "invoice approval routing rules based on amount",
+    "reduce invoice approval errors real time",
+    "invoice approval workflow for accounts payable",
+    "step by step invoice approval workflow guide",
+    "invoice approval workflow with e signatures",
+    "invoice approval workflow integration erp",
+    "invoice approval workflow audit ready records",
+    "invoice approval workflow for small business india",
+    "invoice approval workflow compliance gst",
+    "invoice approval workflow instant pdf generation",
+    "invoice approval workflow real time tracking"
   ],
   "passed": [
-    "flexible discount models gst invoicing",
-    "smart invoicing platform gst discount rules",
-    "dynamic pricing tiered discounts indian manufacturers",
-    "invoice discounting meaning types india",
-    "invoice discounting strategies for startups 2025",
-    "dynamic discounting process examples pros cons",
-    "purchase invoice discounting guide india",
-    "sales invoice discounting platform comparison",
-    "smart gst billing module drag and drop logic",
-    "flexible gst discount rules for small business",
-    "benefits of invoice discounting for cash flow"
+    "real-time invoice approval workflow",
+    "instant pdf download invoice approval",
+    "accelerate client approvals payments",
+    "automate invoice approval process steps",
+    "invoice approval workflow best practices",
+    "how to set up invoice approval workflow",
+    "invoice approval workflow software features",
+    "invoice approval routing rules based on amount",
+    "reduce invoice approval errors real time",
+    "invoice approval workflow for accounts payable",
+    "step by step invoice approval workflow guide",
+    "invoice approval workflow with e signatures",
+    "invoice approval workflow integration erp",
+    "invoice approval workflow audit ready records",
+    "invoice approval workflow for small business india",
+    "invoice approval workflow compliance gst",
+    "invoice approval workflow instant pdf generation",
+    "invoice approval workflow real time tracking"
   ],
-  "maybe": [
-    "automate gst discount management",
-    "how to set up gst discount rules",
-    "gst compliant invoicing with discount schemes",
-    "apply item wise discount gst calculation"
-  ],
+  "maybe": [],
   "failed": [],
   "full_report": [
     {
-      "keyword": "automate gst discount management",
-      "verdict": "MAYBE",
-      "score": 6,
-      "tier1_hits": [
-        "tallysolutions.com",
-        "cleartax.in"
-      ],
+      "keyword": "real-time invoice approval workflow",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "invohydra.com",
-        "tallysolutions.com",
-        "optotax.com",
-        "gstzen.in",
-        "taxilla.com"
+        "doxis.com",
+        "invoice-portal.de",
+        "sap.com",
+        "melio.com",
+        "quadient.com"
       ],
-      "reason": "Moderate competition (score=6). Tier 1 domains present: tallysolutions.com, cleartax.in. Winnable with strong content."
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "flexible discount models gst invoicing",
+      "keyword": "instant pdf download invoice approval",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "craftmypdf.com",
+        "jotform.com",
+        "invoiso.co.in",
+        "pdfbolt.com",
+        "adobe.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "accelerate client approvals payments",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "docs.oracle.com",
+        "bitrix24.in",
+        "convera.com",
+        "wise.com",
+        "elavon.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "automate invoice approval process steps",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "developers.sap.com",
+        "youtube.com",
+        "cflowapps.com",
+        "mysa.io",
+        "netsuite.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "invoice approval workflow best practices",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "rillion.com",
+        "taxilla.com",
+        "approveit.today",
+        "youtube.com",
+        "clear.in"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "how to set up invoice approval workflow",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
-        "tallysolutions.com"
+        "quickbooks.intuit.com"
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "invohydra.com",
-        "flexipayment.in",
-        "refrens.com",
-        "gstcouncil.gov.in",
-        "dealhub.io"
+        "docs.oracle.com",
+        "adobe.com",
+        "blog.approvalmax.com",
+        "quickbooks.intuit.com",
+        "stampli.com"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "smart invoicing platform gst discount rules",
+      "keyword": "invoice approval workflow software features",
       "verdict": "PASS",
-      "score": 3,
-      "tier1_hits": [
-        "tallysolutions.com"
-      ],
+      "score": 0,
+      "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "invohydra.com",
-        "smartbillbook.com",
-        "tallysolutions.com",
-        "vinimay.sharda.co.in",
-        "gstcouncil.gov.in"
+        "signwell.com",
+        "rossum.ai",
+        "rillion.com",
+        "whitevision.com",
+        "pathquest.com"
       ],
-      "reason": "Low authority presence (score=3). Winnable with quality content."
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "how to set up gst discount rules",
-      "verdict": "MAYBE",
-      "score": 6,
-      "tier1_hits": [
-        "tallysolutions.com",
-        "caclubindia.com"
-      ],
+      "keyword": "invoice approval routing rules based on amount",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "gsthero.com",
-        "cbic-gst.gov.in",
-        "hnallp.com",
-        "tax2win.in",
-        "netlawman.co.in"
+        "docsumo.com",
+        "peakflo.co",
+        "hyperbots.com",
+        "stampli.com",
+        "procindex.com"
       ],
-      "reason": "Moderate competition (score=6). Tier 1 domains present: tallysolutions.com, caclubindia.com. Winnable with strong content."
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "dynamic pricing tiered discounts indian manufacturers",
+      "keyword": "reduce invoice approval errors real time",
       "verdict": "PASS",
-      "score": 3,
-      "tier1_hits": [
-        "tallysolutions.com"
-      ],
+      "score": 0,
+      "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "tallysolutions.com",
-        "dealhub.io",
-        "salesforce.com",
-        "tridenstechnology.com",
+        "klippa.com",
+        "peakflo.co",
+        "rillion.com",
+        "docupath.ai",
+        "tyasuite.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "invoice approval workflow for accounts payable",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "precoro.com",
+        "cflowapps.com",
+        "mysa.io",
+        "aiaccountant.com",
+        "naviant.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "step by step invoice approval workflow guide",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "doxis.com",
+        "mysa.io",
+        "blog.approvalmax.com",
+        "melio.com",
+        "community.sap.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "invoice approval workflow with e signatures",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "adobe.com",
+        "doxis.com",
+        "worksbuddy.ai",
+        "blog.approvalmax.com",
+        "signwell.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "invoice approval workflow integration erp",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "rillion.com",
+        "mysa.io",
+        "precoro.com",
+        "ramp.com",
+        "highradius.com"
+      ],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "invoice approval workflow audit ready records",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "agent-f.ai",
+        "doxis.com",
+        "business-software.com",
+        "useflexfinance.com",
         "linkedin.com"
       ],
-      "reason": "Low authority presence (score=3). Winnable with quality content."
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "invoice discounting meaning types india",
+      "keyword": "invoice approval workflow for small business india",
       "verdict": "PASS",
-      "score": 1,
+      "score": 0,
       "tier1_hits": [],
-      "tier2_hits": [
-        "paisabazaar.com"
-      ],
+      "tier2_hits": [],
       "top_5_domains": [
+        "omnicard.in",
+        "aiaccountant.com",
+        "busy.in",
         "clear.in",
-        "kotak.bank.in",
-        "tatacapital.com",
-        "rxil.in",
-        "m1xchange.com"
-      ],
-      "reason": "Low authority presence (score=1). Winnable with quality content."
-    },
-    {
-      "keyword": "invoice discounting strategies for startups 2025",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "dripcapital.com",
-        "recurclub.com",
-        "cashflo.io",
-        "credlix.com",
-        "nowcorp.com"
+        "maysanlabs.com"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "dynamic discounting process examples pros cons",
+      "keyword": "invoice approval workflow compliance gst",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
+        "mysa.io",
+        "taxilla.com",
+        "aiaccountant.com",
         "clear.in",
-        "apexanalytix.com",
-        "fauree.com",
-        "taulia.com",
-        "credinvoice.in"
+        "khatabilling.com"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "purchase invoice discounting guide india",
+      "keyword": "invoice approval workflow instant pdf generation",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "tatacapital.com",
-        "loanframe.com",
-        "ratnaafin.com",
-        "kotak.bank.in",
-        "credable.in"
+        "payouts.com",
+        "jotform.com",
+        "rossum.ai",
+        "adobe.com",
+        "community.n8n.io"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "sales invoice discounting platform comparison",
+      "keyword": "invoice approval workflow real time tracking",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "credlix.com",
-        "flexipayment.in",
-        "gripinvest.in",
-        "kotak.bank.in",
-        "recurclub.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "gst compliant invoicing with discount schemes",
-      "verdict": "MAYBE",
-      "score": 6,
-      "tier1_hits": [
-        "zoho.com",
-        "tallysolutions.com"
-      ],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "zoho.com",
-        "invohydra.com",
-        "razorpay.com",
-        "kdksoftware.com",
-        "business.amazon.in"
-      ],
-      "reason": "Moderate competition (score=6). Tier 1 domains present: zoho.com, tallysolutions.com. Winnable with strong content."
-    },
-    {
-      "keyword": "apply item wise discount gst calculation",
-      "verdict": "MAYBE",
-      "score": 7,
-      "tier1_hits": [
-        "tallysolutions.com",
-        "zoho.com"
-      ],
-      "tier2_hits": [
-        "paisabazaar.com"
-      ],
-      "top_5_domains": [
-        "wise.com",
-        "tallysolutions.com",
-        "youtube.com",
-        "paisabazaar.com",
-        "vinimay.sharda.co.in"
-      ],
-      "reason": "Moderate competition (score=7). Tier 1 domains present: tallysolutions.com, zoho.com | Tier 2 domains present: paisabazaar.com. Winnable with strong content."
-    },
-    {
-      "keyword": "smart gst billing module drag and drop logic",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "invohydra.com",
-        "optechsoft.com",
-        "logicerp.com",
-        "tutorial.gst.gov.in",
-        "microsoft.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "flexible gst discount rules for small business",
-      "verdict": "PASS",
-      "score": 3,
-      "tier1_hits": [
-        "tallysolutions.com"
-      ],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "razorpay.com",
-        "hnallp.com",
-        "cbic-gst.gov.in",
-        "smbhav.amazon.in",
-        "gsthero.com"
-      ],
-      "reason": "Low authority presence (score=3). Winnable with quality content."
-    },
-    {
-      "keyword": "benefits of invoice discounting for cash flow",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "cashflo.io",
-        "kotak.bank.in",
-        "rxil.in",
-        "invoicemart.com",
-        "myndfin.com"
+        "rillion.com",
+        "doxis.com",
+        "melio.com",
+        "blog.approvalmax.com",
+        "hyperbots.com"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     }
