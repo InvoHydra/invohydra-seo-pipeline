@@ -1,317 +1,271 @@
 {
   "surviving_keywords": [
-    "real-time invoice approval workflow",
-    "instant pdf download invoice approval",
-    "accelerate client approvals payments",
-    "automate invoice approval process steps",
-    "invoice approval workflow best practices",
-    "how to set up invoice approval workflow",
-    "invoice approval workflow software features",
-    "invoice approval routing rules based on amount",
-    "reduce invoice approval errors real time",
-    "invoice approval workflow for accounts payable",
-    "step by step invoice approval workflow guide",
-    "invoice approval workflow with e signatures",
-    "invoice approval workflow integration erp",
-    "invoice approval workflow audit ready records",
-    "invoice approval workflow for small business india",
-    "invoice approval workflow compliance gst",
-    "invoice approval workflow instant pdf generation",
-    "invoice approval workflow real time tracking"
+    "automated hsn sac code suggestions",
+    "hsn sac auto suggestion invoicing india",
+    "gst invoice creation with hsn auto fill",
+    "how to automate hsn code entry in invoices",
+    "ai powered gst billing automation",
+    "gst compliant invoicing with hsn mapping",
+    "best gst invoice software with hsn auto suggest",
+    "fast invoice creation hsn sac suggestions",
+    "gst invoice generator with automatic hsn codes",
+    "ai assisted hsn sac code mapping for invoices",
+    "automated hsn sac code management for msme",
+    "gst billing automation hsn sac database",
+    "how to choose invoicing software with hsn auto fill",
+    "hsn sac code database integration invoicing",
+    "gst invoice automation using ai suggestions",
+    "auto populate hsn sac codes in invoices",
+    "gst invoicing with built-in hsn sac suggestions",
+    "quick gst invoice generation hsn auto suggestion"
   ],
   "passed": [
-    "real-time invoice approval workflow",
-    "instant pdf download invoice approval",
-    "accelerate client approvals payments",
-    "automate invoice approval process steps",
-    "invoice approval workflow best practices",
-    "how to set up invoice approval workflow",
-    "invoice approval workflow software features",
-    "invoice approval routing rules based on amount",
-    "reduce invoice approval errors real time",
-    "invoice approval workflow for accounts payable",
-    "step by step invoice approval workflow guide",
-    "invoice approval workflow with e signatures",
-    "invoice approval workflow integration erp",
-    "invoice approval workflow audit ready records",
-    "invoice approval workflow for small business india",
-    "invoice approval workflow compliance gst",
-    "invoice approval workflow instant pdf generation",
-    "invoice approval workflow real time tracking"
+    "automated hsn sac code suggestions",
+    "hsn sac auto suggestion invoicing india",
+    "gst invoice creation with hsn auto fill",
+    "how to automate hsn code entry in invoices",
+    "ai powered gst billing automation",
+    "gst compliant invoicing with hsn mapping",
+    "best gst invoice software with hsn auto suggest",
+    "fast invoice creation hsn sac suggestions",
+    "gst invoice generator with automatic hsn codes",
+    "ai assisted hsn sac code mapping for invoices",
+    "automated hsn sac code management for msme",
+    "gst billing automation hsn sac database",
+    "how to choose invoicing software with hsn auto fill",
+    "hsn sac code database integration invoicing",
+    "gst invoice automation using ai suggestions",
+    "auto populate hsn sac codes in invoices",
+    "gst invoicing with built-in hsn sac suggestions",
+    "quick gst invoice generation hsn auto suggestion"
   ],
   "maybe": [],
   "failed": [],
   "full_report": [
     {
-      "keyword": "real-time invoice approval workflow",
+      "keyword": "automated hsn sac code suggestions",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "doxis.com",
-        "invoice-portal.de",
-        "sap.com",
-        "melio.com",
-        "quadient.com"
+        "wimonline.in",
+        "invoicefree.in",
+        "hisabkitab.co",
+        "erp.relaso.com",
+        "swarajyainfotech.in"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "instant pdf download invoice approval",
+      "keyword": "hsn sac auto suggestion invoicing india",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "craftmypdf.com",
-        "jotform.com",
-        "invoiso.co.in",
-        "pdfbolt.com",
-        "adobe.com"
+        "incorpx.io",
+        "ubikon.in",
+        "erpgroup.in",
+        "invohydra.com",
+        "whitebooks.in"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "accelerate client approvals payments",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "docs.oracle.com",
-        "bitrix24.in",
-        "convera.com",
-        "wise.com",
-        "elavon.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "automate invoice approval process steps",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "developers.sap.com",
-        "youtube.com",
-        "cflowapps.com",
-        "mysa.io",
-        "netsuite.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "invoice approval workflow best practices",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "rillion.com",
-        "taxilla.com",
-        "approveit.today",
-        "youtube.com",
-        "clear.in"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "how to set up invoice approval workflow",
+      "keyword": "gst invoice creation with hsn auto fill",
       "verdict": "PASS",
       "score": 3,
       "tier1_hits": [
-        "quickbooks.intuit.com"
+        "tallysolutions.com"
       ],
       "tier2_hits": [],
       "top_5_domains": [
-        "docs.oracle.com",
-        "adobe.com",
-        "blog.approvalmax.com",
-        "quickbooks.intuit.com",
-        "stampli.com"
+        "tallysolutions.com",
+        "stockregister.in",
+        "refrens.com",
+        "khatabilling.com",
+        "autoinvoicebuddy.in"
       ],
       "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "invoice approval workflow software features",
+      "keyword": "how to automate hsn code entry in invoices",
+      "verdict": "PASS",
+      "score": 3,
+      "tier1_hits": [
+        "tallysolutions.com"
+      ],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "apragya.ai",
+        "aiworkflowindia.com",
+        "easyoutdesk.com",
+        "linkedin.com",
+        "tallysolutions.com"
+      ],
+      "reason": "Low authority presence (score=3). Winnable with quality content."
+    },
+    {
+      "keyword": "ai powered gst billing automation",
+      "verdict": "PASS",
+      "score": 3,
+      "tier1_hits": [
+        "zoho.com"
+      ],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "khatabilling.com",
+        "invohydra.com",
+        "zoho.com",
+        "zybill.in",
+        "optechsoft.com"
+      ],
+      "reason": "Low authority presence (score=3). Winnable with quality content."
+    },
+    {
+      "keyword": "gst compliant invoicing with hsn mapping",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "signwell.com",
-        "rossum.ai",
-        "rillion.com",
-        "whitevision.com",
-        "pathquest.com"
+        "base.com",
+        "erpgroup.in",
+        "ubikon.in",
+        "swadeshpos.com",
+        "kinematicapp.com"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "invoice approval routing rules based on amount",
+      "keyword": "best gst invoice software with hsn auto suggest",
       "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "docsumo.com",
-        "peakflo.co",
-        "hyperbots.com",
-        "stampli.com",
-        "procindex.com"
+      "score": 3,
+      "tier1_hits": [
+        "cleartax.in"
       ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "reduce invoice approval errors real time",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "klippa.com",
-        "peakflo.co",
-        "rillion.com",
-        "docupath.ai",
-        "tyasuite.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "invoice approval workflow for accounts payable",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "precoro.com",
-        "cflowapps.com",
-        "mysa.io",
-        "aiaccountant.com",
-        "naviant.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "step by step invoice approval workflow guide",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "doxis.com",
-        "mysa.io",
-        "blog.approvalmax.com",
-        "melio.com",
-        "community.sap.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "invoice approval workflow with e signatures",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "adobe.com",
-        "doxis.com",
-        "worksbuddy.ai",
-        "blog.approvalmax.com",
-        "signwell.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "invoice approval workflow integration erp",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "rillion.com",
-        "mysa.io",
-        "precoro.com",
-        "ramp.com",
-        "highradius.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "invoice approval workflow audit ready records",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "agent-f.ai",
-        "doxis.com",
-        "business-software.com",
-        "useflexfinance.com",
-        "linkedin.com"
-      ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
-    },
-    {
-      "keyword": "invoice approval workflow for small business india",
-      "verdict": "PASS",
-      "score": 0,
-      "tier1_hits": [],
-      "tier2_hits": [],
-      "top_5_domains": [
-        "omnicard.in",
-        "aiaccountant.com",
+        "cleartax.in",
         "busy.in",
-        "clear.in",
-        "maysanlabs.com"
+        "erpgroup.in",
+        "khatabilling.com",
+        "ubikon.in"
       ],
-      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+      "reason": "Low authority presence (score=3). Winnable with quality content."
     },
     {
-      "keyword": "invoice approval workflow compliance gst",
+      "keyword": "fast invoice creation hsn sac suggestions",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
       "top_5_domains": [
-        "mysa.io",
-        "taxilla.com",
+        "freegstbill.in",
+        "chromewebstore.google.com",
+        "gstkhata.com",
         "aiaccountant.com",
-        "clear.in",
-        "khatabilling.com"
+        "savarupee.in"
       ],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "invoice approval workflow instant pdf generation",
+      "keyword": "gst invoice generator with automatic hsn codes",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
-      "top_5_domains": [
-        "payouts.com",
-        "jotform.com",
-        "rossum.ai",
-        "adobe.com",
-        "community.n8n.io"
-      ],
+      "top_5_domains": [],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     },
     {
-      "keyword": "invoice approval workflow real time tracking",
+      "keyword": "ai assisted hsn sac code mapping for invoices",
       "verdict": "PASS",
       "score": 0,
       "tier1_hits": [],
       "tier2_hits": [],
-      "top_5_domains": [
-        "rillion.com",
-        "doxis.com",
-        "melio.com",
-        "blog.approvalmax.com",
-        "hyperbots.com"
+      "top_5_domains": [],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "automated hsn sac code management for msme",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "gst billing automation hsn sac database",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "how to choose invoicing software with hsn auto fill",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "hsn sac code database integration invoicing",
+      "verdict": "PASS",
+      "score": 3,
+      "tier1_hits": [
+        "tallysolutions.com"
       ],
+      "tier2_hits": [],
+      "top_5_domains": [
+        "khatabilling.com",
+        "erpgroup.in",
+        "help.sap.com",
+        "mochatechnologies.com",
+        "tallysolutions.com"
+      ],
+      "reason": "Low authority presence (score=3). Winnable with quality content."
+    },
+    {
+      "keyword": "gst invoice automation using ai suggestions",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "auto populate hsn sac codes in invoices",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "gst invoicing with built-in hsn sac suggestions",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [],
+      "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
+    },
+    {
+      "keyword": "quick gst invoice generation hsn auto suggestion",
+      "verdict": "PASS",
+      "score": 0,
+      "tier1_hits": [],
+      "tier2_hits": [],
+      "top_5_domains": [],
       "reason": "No major authority domains in top 10. High opportunity for InvoHydra."
     }
   ]

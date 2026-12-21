@@ -1,35 +1,31 @@
 {
   "clusters": [
     {
-      "hub_topic": "Invoice Approval Workflow",
+      "hub_topic": "HSN/SAC code automation and suggestions for GST invoicing",
       "demand": "High",
       "intent": "Transactional",
-      "product_fit_rationale": "InvoHydra supports real-time approval updates, invoice status tracking, instant PDF downloads, and direct PDF sharing, enabling businesses to set up, automate, and monitor invoice approval processes. Advanced filters and API access allow routing rules based on amount and ERP integration, while GST compliance, audit-ready reporting, and multi‑device access meet Indian SMB requirements.",
+      "product_fit_rationale": "InvoHydra supports automatic HSN/SAC code suggestions, auto‑fill, and database integration (hsn_sac_code_suggestions:true), enabling fast, compliant GST invoice creation and management.",
       "keywords": [
-        "real-time invoice approval workflow",
-        "instant pdf download invoice approval",
-        "accelerate client approvals payments",
-        "automate invoice approval process steps",
-        "invoice approval workflow best practices",
-        "how to set up invoice approval workflow",
-        "invoice approval workflow software features",
-        "invoice approval routing rules based on amount",
-        "reduce invoice approval errors real time",
-        "invoice approval workflow for accounts payable",
-        "step by step invoice approval workflow guide",
-        "invoice approval workflow integration erp",
-        "invoice approval workflow audit ready records",
-        "invoice approval workflow for small business india",
-        "invoice approval workflow compliance gst",
-        "invoice approval workflow instant pdf generation",
-        "invoice approval workflow real time tracking"
+        "automated hsn sac code suggestions",
+        "hsn sac auto suggestion invoicing india",
+        "gst invoice creation with hsn auto fill",
+        "how to automate hsn code entry in invoices",
+        "gst billing automation",
+        "gst compliant invoicing with hsn mapping",
+        "best gst invoice software with hsn auto suggest",
+        "fast invoice creation hsn sac suggestions",
+        "gst invoice generator with automatic hsn codes",
+        "hsn sac code mapping for invoices",
+        "automated hsn sac code management for msme",
+        "gst billing automation hsn sac database",
+        "how to choose invoicing software with hsn auto fill",
+        "hsn sac code database integration invoicing",
+        "gst invoice automation using suggestions",
+        "auto populate hsn sac codes in invoices",
+        "gst invoicing with built-in hsn sac suggestions",
+        "quick gst invoice generation hsn auto suggestion"
       ]
     }
   ],
-  "rejected_keywords": [
-    {
-      "original": "invoice approval workflow with e signatures",
-      "reason": "Feature 'e signatures' is not listed as a supported capability in the product truth map."
-    }
-  ]
+  "rejected_keywords": []
 }
