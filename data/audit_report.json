@@ -1,415 +1,42 @@
 {
-  "top_10": [
-    {
-      "keyword": "ai driven gst invoice automation",
-      "filename": "ai-driven-gst-invoice-automation.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/ai-driven-gst-invoice-automation"
-    },
-    {
-      "keyword": "small business expense management india",
-      "filename": "small-business-expense-management-india.json",
-      "rank": 5,
-      "url": "https://invohydra.com/blog/small-business-expense-management-india"
-    },
-    {
-      "keyword": "delivery challan gst compliance guide",
-      "filename": "delivery-challan-gst-compliance-guide.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/delivery-challan-gst-compliance-guide"
-    },
-    {
-      "keyword": "mobile invoicing accelerate payments",
-      "filename": "mobile-invoicing-accelerate-payments.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/mobile-invoicing-accelerate-payments"
-    },
-    {
-      "keyword": "pos billing software for small businesses",
-      "filename": "pos-billing-software-for-small-businesses.json",
-      "rank": 7,
-      "url": "https://invohydra.com/blog/pos-billing-software-for-small-businesses"
-    },
+  "top_10": [],
+  "page_2_refresh": [],
+  "not_found_or_deep": [
     {
       "keyword": "hrms payroll gst invoicing integration guide",
       "filename": "hrms-payroll-gst-invoicing-integration-guide.json",
-      "rank": 1,
+      "rank": -1,
       "url": "https://www.invohydra.com/blog/hrms-payroll-gst-invoicing-integration-guide"
-    },
-    {
-      "keyword": "gst compliant inventory management",
-      "filename": "gst-compliant-inventory-management.json",
-      "rank": 2,
-      "url": "https://invohydra.com/blog/gst-compliant-inventory-management"
-    },
-    {
-      "keyword": "2026 gst billing software comparison guide",
-      "filename": "2026-gst-billing-software-comparison-guide.json",
-      "rank": 2,
-      "url": "https://invohydra.com/blog/2026-gst-billing-software-comparison-guide"
-    },
-    {
-      "keyword": "bulk invoice upload guide b2b",
-      "filename": "bulk-invoice-upload-guide-b2b.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/bulk-invoice-upload-guide-b2b"
-    },
-    {
-      "keyword": "payment links accelerate sme cash flow",
-      "filename": "payment-links-accelerate-sme-cash-flow.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/payment-links-accelerate-sme-cash-flow"
-    },
-    {
-      "keyword": "integrate irn generation api",
-      "filename": "integrate-irn-generation-api.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/integrate-irn-generation-api"
     },
     {
       "keyword": "multi payment acceptance faster payments indian smes",
       "filename": "multi-payment-acceptance-faster-payments-indian-smes.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/multi-payment-acceptance-faster-payments-indian-smes"
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/multi-payment-acceptance-faster-payments-indian-smes"
     },
     {
-      "keyword": "debit note workflow indian b2b",
-      "filename": "debit-note-workflow-indian-b2b.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/debit-note-workflow-indian-b2b"
-    },
-    {
-      "keyword": "gst billing analytics automation smes",
-      "filename": "gst-billing-analytics-automation-smes.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/gst-billing-analytics-automation-smes"
-    },
-    {
-      "keyword": "transform b2b billing invoicing api",
-      "filename": "transform-b2b-billing-invoicing-api.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/transform-b2b-billing-invoicing-api"
-    },
-    {
-      "keyword": "real time inventory tracking benefits",
-      "filename": "real-time-inventory-tracking-benefits.json",
-      "rank": 6,
-      "url": "https://invohydra.com/blog/real-time-inventory-tracking-benefits"
-    },
-    {
-      "keyword": "ai powered gst invoice automation",
-      "filename": "ai-powered-gst-invoice-automation.json",
-      "rank": 4,
-      "url": "https://invohydra.com/blog/ai-driven-gst-invoice-automation"
-    },
-    {
-      "keyword": "real time sync gst invoicing",
-      "filename": "real-time-sync-gst-invoicing.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/real-time-sync-gst-invoicing"
-    },
-    {
-      "keyword": "integrated expense gst billing b2b",
-      "filename": "integrated-expense-gst-billing-b2b.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/integrated-expense-gst-billing-b2b"
-    },
-    {
-      "keyword": "hrms payroll gst automation smes",
-      "filename": "hrms-payroll-gst-automation-smes.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/hrms-payroll-gst-automation-smes"
-    },
-    {
-      "keyword": "instant stock visibility gst compliance",
-      "filename": "instant-stock-visibility-gst-compliance.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/instant-stock-visibility-gst-compliance"
-    },
-    {
-      "keyword": "ai powered crm gst billing india",
-      "filename": "ai-powered-crm-gst-billing-india.json",
-      "rank": 1,
-      "url": "https://www.invohydra.com/blog/ai-powered-crm-gst-billing-india"
-    },
-    {
-      "keyword": "instant stock sync boost sales",
-      "filename": "instant-stock-sync-boost-sales.json",
-      "rank": 1,
-      "url": "https://www.invohydra.com/blog/instant-stock-sync-boost-sales"
-    },
-    {
-      "keyword": "ai chatbot invoice automation india",
-      "filename": "ai-chatbot-invoice-automation-india.json",
-      "rank": 1,
-      "url": "https://www.invohydra.com/blog/ai-chatbot-invoice-automation-india"
-    },
-    {
-      "keyword": "irp integration guide freight billing",
-      "filename": "irp-integration-guide-freight-billing.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/irp-integration-guide-freight-billing"
-    },
-    {
-      "keyword": "confused about invoices",
-      "filename": "confused-about-invoices.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/confused-about-invoices"
-    },
-    {
-      "keyword": "mobile gst compliance e way bill management",
-      "filename": "mobile-gst-compliance-e-way-bill-management.json",
-      "rank": 5,
-      "url": "https://invohydra.com/blog/mobile-gst-compliance-e-way-bill-management"
-    },
-    {
-      "keyword": "e invoicing benefits b2b business impact",
-      "filename": "e-invoicing-benefits-b2b-business-impact.json",
-      "rank": 5,
-      "url": "https://invohydra.com/blog/e-invoicing-benefits-b2b-business-impact"
-    },
-    {
-      "keyword": "automated gstr 1 compliance guide",
-      "filename": "automated-gstr-1-compliance-guide.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/automated-gstr-1-compliance-guide"
-    },
-    {
-      "keyword": "ai voice assistant billing payments india",
-      "filename": "ai-voice-assistant-billing-payments-india.json",
-      "rank": 1,
-      "url": "https://www.invohydra.com/blog/ai-voice-assistant-billing-payments-india"
-    },
-    {
-      "keyword": "e invoicing api integration india guide",
-      "filename": "e-invoicing-api-integration-india-guide.json",
-      "rank": 2,
-      "url": "https://invohydra.com/blog/e-invoicing-api-integration-india-guide"
-    },
-    {
-      "keyword": "streamlining customer loyalty programs",
-      "filename": "streamlining-customer-loyalty-programs.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/streamlining-customer-loyalty-programs"
-    },
-    {
-      "keyword": "real time gst invoicing live sales",
-      "filename": "real-time-gst-invoicing-live-sales.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/real-time-gst-invoicing-live-sales"
-    },
-    {
-      "keyword": "gst billing and inventory management solutions",
-      "filename": "gst-billing-and-inventory-management-solutions.json",
-      "rank": 4,
-      "url": "https://invohydra.com/blog/gst-billing-and-inventory-management-solutions"
-    },
-    {
-      "keyword": "ai crm gst billing integration india",
-      "filename": "ai-crm-gst-billing-integration-india.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/ai-crm-gst-billing-integration-india"
-    },
-    {
-      "keyword": "invoicing software for customer loyalty",
-      "filename": "invoicing-software-for-customer-loyalty.json",
-      "rank": 2,
-      "url": "https://invohydra.com/blog/invoicing-software-for-customer-loyalty"
-    },
-    {
-      "keyword": "automate e invoicing compliance reporting",
-      "filename": "automate-e-invoicing-compliance-reporting.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/automate-e-invoicing-compliance-reporting"
-    },
-    {
-      "keyword": "ai powered gst compliance error reduction",
-      "filename": "ai-powered-gst-compliance-error-reduction.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/ai-powered-gst-compliance-error-reduction"
-    },
-    {
-      "keyword": "seamless irp integration gst compliance",
-      "filename": "seamless-irp-integration-gst-compliance.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/seamless-irp-integration-gst-compliance"
-    },
-    {
-      "keyword": "introducing hydra ai suite",
-      "filename": "introducing-hydra-ai.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/introducing-hydra-ai"
-    },
-    {
-      "keyword": "bulk irn generation india einvoicing",
-      "filename": "bulk-irn-generation-india-einvoicing.json",
-      "rank": 8,
-      "url": "https://invohydra.com/blog/bulk-irn-generation-india-einvoicing"
-    },
-    {
-      "keyword": "bulk gstin validation for gst compliance",
-      "filename": "bulk-gstin-validation-for-gst-compliance.json",
-      "rank": 3,
-      "url": "https://invohydra.com/blog/bulk-gstin-validation-for-gst-compliance"
-    },
-    {
-      "keyword": "whatsapp invoice sharing indian smbs",
-      "filename": "whatsapp-invoice-sharing-indian-smbs.json",
-      "rank": 1,
-      "url": "https://www.invohydra.com/blog/whatsapp-invoice-sharing-indian-smbs"
-    },
-    {
-      "keyword": "secure session access control invoicing india",
-      "filename": "secure-session-access-control-invoicing-india.json",
-      "rank": 3,
-      "url": "https://invohydra.com/blog"
+      "keyword": "instant invoice tracking india",
+      "filename": "instant-invoice-tracking-india.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/instant-invoice-tracking-india"
     },
     {
       "keyword": "cloud backup for business data security",
       "filename": "cloud-backup-for-business-data-security.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/cloud-backup-for-business-data-security"
-    },
-    {
-      "keyword": "fast and accurate billing solutions",
-      "filename": "fast-and-accurate-billing-solutions.json",
-      "rank": 2,
-      "url": "https://invohydra.com/blog/fast-and-accurate-billing-solutions"
-    },
-    {
-      "keyword": "automate gst discount management",
-      "filename": "automate-gst-discount-management.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/automate-gst-discount-management"
-    },
-    {
-      "keyword": "smart billing inventory indian retail",
-      "filename": "smart-billing-inventory-indian-retail.json",
-      "rank": 1,
-      "url": "https://invohydra.com/blog/smart-billing-inventory-indian-retail"
-    },
-    {
-      "keyword": "credit note management gst compliance",
-      "filename": "credit-note-management-gst-compliance.json",
-      "rank": 3,
-      "url": "https://www.invohydra.com/blog/credit-note-management-gst-compliance"
-    }
-  ],
-  "page_2_refresh": [],
-  "not_found_or_deep": [
-    {
-      "keyword": "small business accounting and bookkeeping tips",
-      "filename": "small-business-accounting-and-bookkeeping-tips.json",
       "rank": -1,
-      "url": "https://www.invohydra.com/blog/small-business-accounting-and-bookkeeping-tips"
+      "url": "https://www.invohydra.com/blog/cloud-backup-for-business-data-security"
     },
     {
-      "keyword": "automate gst einvoicing tools",
-      "filename": "automate-gst-einvoicing-tools.json",
+      "keyword": "streamlining customer loyalty programs",
+      "filename": "streamlining-customer-loyalty-programs.json",
       "rank": -1,
-      "url": "https://www.invohydra.com/blog/automate-gst-einvoicing-tools"
+      "url": "https://www.invohydra.com/blog/streamlining-customer-loyalty-programs"
     },
     {
-      "keyword": "automated tax compliance for small businesses",
-      "filename": "automated-tax-compliance-for-small-businesses.json",
+      "keyword": "ai chatbot invoice automation india",
+      "filename": "ai-chatbot-invoice-automation-india.json",
       "rank": -1,
-      "url": "https://www.invohydra.com/blog/automated-tax-compliance-for-small-businesses"
-    },
-    {
-      "keyword": "gst registration for e commerce businesses",
-      "filename": "gst-registration-for-e-commerce-businesses.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/gst-registration-for-e-commerce-businesses"
-    },
-    {
-      "keyword": "ai crm invoicing gst automation india",
-      "filename": "ai-crm-invoicing-gst-automation-india.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/ai-crm-invoicing-gst-automation-india"
-    },
-    {
-      "keyword": "pos billing software for retail",
-      "filename": "pos-billing-software-for-retail.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/pos-billing-software-for-retail"
-    },
-    {
-      "keyword": "2026 e invoice e way bill automation",
-      "filename": "2026-e-invoice-e-way-bill-automation.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/2026-e-invoice-e-way-bill-automation"
-    },
-    {
-      "keyword": "live cash flow dashboard startup insights",
-      "filename": "live-cash-flow-dashboard-startup-insights.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/live-cash-flow-dashboard-startup-insights"
-    },
-    {
-      "keyword": "gstr 1 filing process guide",
-      "filename": "gstr-1-filing-process-guide.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/gstr-1-filing-process-guide"
-    },
-    {
-      "keyword": "gst verification api for businesses",
-      "filename": "gst-verification-api-for-businesses.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/gst-verification-api-for-businesses"
-    },
-    {
-      "keyword": "dynamic pricing tiered discounts manufacturing",
-      "filename": "dynamic-pricing-tiered-discounts-manufacturing.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/dynamic-pricing-tiered-discounts-manufacturing"
-    },
-    {
-      "keyword": "product variant bundle pricing b2b invoicing",
-      "filename": "product-variant-bundle-pricing-b2b-invoicing.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/product-variant-bundle-pricing-b2b-invoicing"
-    },
-    {
-      "keyword": "automated whatsapp invoicing payment links",
-      "filename": "automated-whatsapp-invoicing-payment-links.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/automated-whatsapp-invoicing-payment-links"
-    },
-    {
-      "keyword": "instant gst billing live analytics",
-      "filename": "instant-gst-billing-live-analytics.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/instant-gst-billing-live-analytics"
-    },
-    {
-      "keyword": "choosing the right pos system",
-      "filename": "choosing-the-right-pos-system.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/choosing-the-right-pos-system"
-    },
-    {
-      "keyword": "multi device invoicing indian smes",
-      "filename": "multi-device-invoicing-indian-smes.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/multi-device-invoicing-indian-smes"
-    },
-    {
-      "keyword": "one click gstr1 reporting export",
-      "filename": "one-click-gstr1-reporting-export.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/one-click-gstr1-reporting-export"
-    },
-    {
-      "keyword": "gst compliance for e commerce sellers",
-      "filename": "gst-compliance-for-e-commerce-sellers.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/gst-compliance-for-e-commerce-sellers"
-    },
-    {
-      "keyword": "tax automation solutions for businesses",
-      "filename": "tax-automation-solutions-for-businesses.json",
-      "rank": -1,
-      "url": "https://www.invohydra.com/blog/tax-automation-solutions-for-businesses"
+      "url": "https://www.invohydra.com/blog/ai-chatbot-invoice-automation-india"
     },
     {
       "keyword": "real time payment tracking for businesses",
@@ -418,10 +45,82 @@
       "url": "https://www.invohydra.com/blog/real-time-payment-tracking-for-businesses"
     },
     {
-      "keyword": "payroll gst invoicing integration india",
-      "filename": "payroll-gst-invoicing-integration-india.json",
+      "keyword": "bulk irn generation india einvoicing",
+      "filename": "bulk-irn-generation-india-einvoicing.json",
       "rank": -1,
-      "url": "https://www.invohydra.com/blog/payroll-gst-invoicing-integration-india"
+      "url": "https://www.invohydra.com/blog/bulk-irn-generation-india-einvoicing"
+    },
+    {
+      "keyword": "ai crm gst billing integration india",
+      "filename": "ai-crm-gst-billing-integration-india.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/ai-crm-gst-billing-integration-india"
+    },
+    {
+      "keyword": "pos billing software for retail",
+      "filename": "pos-billing-software-for-retail.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/pos-billing-software-for-retail"
+    },
+    {
+      "keyword": "integrated expense gst billing b2b",
+      "filename": "integrated-expense-gst-billing-b2b.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/integrated-expense-gst-billing-b2b"
+    },
+    {
+      "keyword": "seamless irp integration gst compliance",
+      "filename": "seamless-irp-integration-gst-compliance.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/seamless-irp-integration-gst-compliance"
+    },
+    {
+      "keyword": "instant stock sync boost sales",
+      "filename": "instant-stock-sync-boost-sales.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/instant-stock-sync-boost-sales"
+    },
+    {
+      "keyword": "payment links accelerate sme cash flow",
+      "filename": "payment-links-accelerate-sme-cash-flow.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/payment-links-accelerate-sme-cash-flow"
+    },
+    {
+      "keyword": "multi device invoicing indian smes",
+      "filename": "multi-device-invoicing-indian-smes.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/multi-device-invoicing-indian-smes"
+    },
+    {
+      "keyword": "ai powered crm gst billing india",
+      "filename": "ai-powered-crm-gst-billing-india.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/ai-powered-crm-gst-billing-india"
+    },
+    {
+      "keyword": "real time gst invoicing live sales",
+      "filename": "real-time-gst-invoicing-live-sales.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/real-time-gst-invoicing-live-sales"
+    },
+    {
+      "keyword": "fast and accurate billing solutions",
+      "filename": "fast-and-accurate-billing-solutions.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/fast-and-accurate-billing-solutions"
+    },
+    {
+      "keyword": "tax automation solutions for businesses",
+      "filename": "tax-automation-solutions-for-businesses.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/tax-automation-solutions-for-businesses"
+    },
+    {
+      "keyword": "gst billing and inventory management solutions",
+      "filename": "gst-billing-and-inventory-management-solutions.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gst-billing-and-inventory-management-solutions"
     },
     {
       "keyword": "inventory management software for small businesses in india",
@@ -430,10 +129,40 @@
       "url": "https://www.invohydra.com/blog/inventory-management-software-for-small-businesses-in-india"
     },
     {
-      "keyword": "gstr 1 filing made easy",
-      "filename": "gstr-1-filing-made-easy.json",
+      "keyword": "automated gstr 1 compliance guide",
+      "filename": "automated-gstr-1-compliance-guide.json",
       "rank": -1,
-      "url": "https://www.invohydra.com/blog/gstr-1-filing-made-easy"
+      "url": "https://www.invohydra.com/blog/automated-gstr-1-compliance-guide"
+    },
+    {
+      "keyword": "gst invoicing recruitment hr services",
+      "filename": "gst-invoicing-recruitment-hr-services.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gst-invoicing-recruitment-hr-services"
+    },
+    {
+      "keyword": "gst verification api for businesses",
+      "filename": "gst-verification-api-for-businesses.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gst-verification-api-for-businesses"
+    },
+    {
+      "keyword": "confused about invoices",
+      "filename": "confused-about-invoices.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/confused-about-invoices"
+    },
+    {
+      "keyword": "instant stock visibility gst compliance",
+      "filename": "instant-stock-visibility-gst-compliance.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/instant-stock-visibility-gst-compliance"
+    },
+    {
+      "keyword": "gst payroll attendance invoicing india",
+      "filename": "gst-payroll-attendance-invoicing-india.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gst-payroll-attendance-invoicing-india"
     },
     {
       "keyword": "gst quotation management software india",
@@ -442,16 +171,346 @@
       "url": "https://www.invohydra.com/blog/gst-quotation-management-software-india"
     },
     {
-      "keyword": "streamline invoice inventory management",
-      "filename": "streamline-invoice-inventory-management.json",
+      "keyword": "ai driven gst invoice automation",
+      "filename": "ai-driven-gst-invoice-automation.json",
       "rank": -1,
-      "url": "https://www.invohydra.com/blog/streamline-invoice-inventory-management"
+      "url": "https://www.invohydra.com/blog/ai-driven-gst-invoice-automation"
+    },
+    {
+      "keyword": "instant gst billing live analytics",
+      "filename": "instant-gst-billing-live-analytics.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/instant-gst-billing-live-analytics"
+    },
+    {
+      "keyword": "invoice discounting strategies india b2b",
+      "filename": "invoice-discounting-strategies-india-b2b.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/invoice-discounting-strategies-india-b2b"
+    },
+    {
+      "keyword": "product variant bundle pricing b2b invoicing",
+      "filename": "product-variant-bundle-pricing-b2b-invoicing.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/product-variant-bundle-pricing-b2b-invoicing"
+    },
+    {
+      "keyword": "automate e invoicing compliance reporting",
+      "filename": "automate-e-invoicing-compliance-reporting.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/automate-e-invoicing-compliance-reporting"
+    },
+    {
+      "keyword": "real time inventory tracking benefits",
+      "filename": "real-time-inventory-tracking-benefits.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/real-time-inventory-tracking-benefits"
+    },
+    {
+      "keyword": "gst compliant inventory management",
+      "filename": "gst-compliant-inventory-management.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gst-compliant-inventory-management"
+    },
+    {
+      "keyword": "smart invoice approval workflow guide",
+      "filename": "smart-invoice-approval-workflow-guide.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/smart-invoice-approval-workflow-guide"
+    },
+    {
+      "keyword": "introducing hydra ai suite",
+      "filename": "introducing-hydra-ai.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/introducing-hydra-ai-suite"
+    },
+    {
+      "keyword": "gst compliance for e commerce sellers",
+      "filename": "gst-compliance-for-e-commerce-sellers.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gst-compliance-for-e-commerce-sellers"
+    },
+    {
+      "keyword": "bulk gstin validation for gst compliance",
+      "filename": "bulk-gstin-validation-for-gst-compliance.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/bulk-gstin-validation-for-gst-compliance"
+    },
+    {
+      "keyword": "real time sync gst invoicing",
+      "filename": "real-time-sync-gst-invoicing.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/real-time-sync-gst-invoicing"
+    },
+    {
+      "keyword": "small business expense management india",
+      "filename": "small-business-expense-management-india.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/small-business-expense-management-india"
+    },
+    {
+      "keyword": "debit note workflow indian b2b",
+      "filename": "debit-note-workflow-indian-b2b.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/debit-note-workflow-indian-b2b"
+    },
+    {
+      "keyword": "credit note management gst compliance",
+      "filename": "credit-note-management-gst-compliance.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/credit-note-management-gst-compliance"
+    },
+    {
+      "keyword": "e invoicing benefits b2b business impact",
+      "filename": "e-invoicing-benefits-b2b-business-impact.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/e-invoicing-benefits-b2b-business-impact"
+    },
+    {
+      "keyword": "pos billing software for small businesses",
+      "filename": "pos-billing-software-for-small-businesses.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/pos-billing-software-for-small-businesses"
+    },
+    {
+      "keyword": "small business accounting and bookkeeping tips",
+      "filename": "small-business-accounting-and-bookkeeping-tips.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/small-business-accounting-and-bookkeeping-tips"
+    },
+    {
+      "keyword": "automated gst discount rules b2b cash flow",
+      "filename": "automated-gst-discount-rules-b2b-cash-flow.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/automated-gst-discount-rules-b2b-cash-flow"
+    },
+    {
+      "keyword": "automate gst discount management",
+      "filename": "automate-gst-discount-management.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/automate-gst-discount-management"
+    },
+    {
+      "keyword": "invoicing software for customer loyalty",
+      "filename": "invoicing-software-for-customer-loyalty.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/invoicing-software-for-customer-loyalty"
+    },
+    {
+      "keyword": "choose gst billing software indian smes",
+      "filename": "choose-gst-billing-software-indian-smes.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/choose-gst-billing-software-indian-smes"
+    },
+    {
+      "keyword": "automate gst einvoicing tools",
+      "filename": "automate-gst-einvoicing-tools.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/automate-gst-einvoicing-tools"
+    },
+    {
+      "keyword": "ai voice assistant billing payments india",
+      "filename": "ai-voice-assistant-billing-payments-india.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/ai-voice-assistant-billing-payments-india"
+    },
+    {
+      "keyword": "one click gstr1 reporting export",
+      "filename": "one-click-gstr1-reporting-export.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/one-click-gstr1-reporting-export"
+    },
+    {
+      "keyword": "gst billing analytics automation smes",
+      "filename": "gst-billing-analytics-automation-smes.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gst-billing-analytics-automation-smes"
+    },
+    {
+      "keyword": "dynamic pricing tiered discounts manufacturing",
+      "filename": "dynamic-pricing-tiered-discounts-manufacturing.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/dynamic-pricing-tiered-discounts-manufacturing"
+    },
+    {
+      "keyword": "integrate irn generation api",
+      "filename": "integrate-irn-generation-api.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/integrate-irn-generation-api"
+    },
+    {
+      "keyword": "live cash flow dashboard startup insights",
+      "filename": "live-cash-flow-dashboard-startup-insights.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/live-cash-flow-dashboard-startup-insights"
+    },
+    {
+      "keyword": "transform b2b billing invoicing api",
+      "filename": "transform-b2b-billing-invoicing-api.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/transform-b2b-billing-invoicing-api"
+    },
+    {
+      "keyword": "2026 e invoice e way bill automation",
+      "filename": "2026-e-invoice-e-way-bill-automation.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/2026-e-invoice-e-way-bill-automation"
+    },
+    {
+      "keyword": "gst registration for e commerce businesses",
+      "filename": "gst-registration-for-e-commerce-businesses.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gst-registration-for-e-commerce-businesses"
+    },
+    {
+      "keyword": "secure session access control invoicing india",
+      "filename": "secure-session-access-control-invoicing-india.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/secure-session-access-control-invoicing-india"
+    },
+    {
+      "keyword": "gstr 1 filing process guide",
+      "filename": "gstr-1-filing-process-guide.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gstr-1-filing-process-guide"
+    },
+    {
+      "keyword": "ai crm invoicing gst automation india",
+      "filename": "ai-crm-invoicing-gst-automation-india.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/ai-crm-invoicing-gst-automation-india"
+    },
+    {
+      "keyword": "mobile gst compliance e way bill management",
+      "filename": "mobile-gst-compliance-e-way-bill-management.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/mobile-gst-compliance-e-way-bill-management"
+    },
+    {
+      "keyword": "choosing the right pos system",
+      "filename": "choosing-the-right-pos-system.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/choosing-the-right-pos-system"
+    },
+    {
+      "keyword": "gst billing software compliance headaches smes",
+      "filename": "gst-billing-software-compliance-headaches-smes.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gst-billing-software-compliance-headaches-smes"
+    },
+    {
+      "keyword": "mobile invoicing accelerate payments",
+      "filename": "mobile-invoicing-accelerate-payments.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/mobile-invoicing-accelerate-payments"
+    },
+    {
+      "keyword": "automated whatsapp invoicing payment links",
+      "filename": "automated-whatsapp-invoicing-payment-links.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/automated-whatsapp-invoicing-payment-links"
+    },
+    {
+      "keyword": "bulk invoice upload guide b2b",
+      "filename": "bulk-invoice-upload-guide-b2b.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/bulk-invoice-upload-guide-b2b"
     },
     {
       "keyword": "cash flow management strategies",
       "filename": "cash-flow-management-strategies.json",
       "rank": -1,
       "url": "https://www.invohydra.com/blog/cash-flow-management-strategies"
+    },
+    {
+      "keyword": "payroll gst invoicing integration india",
+      "filename": "payroll-gst-invoicing-integration-india.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/payroll-gst-invoicing-integration-india"
+    },
+    {
+      "keyword": "ai powered gst invoice automation",
+      "filename": "ai-powered-gst-invoice-automation.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/ai-powered-gst-invoice-automation"
+    },
+    {
+      "keyword": "ai powered gst compliance error reduction",
+      "filename": "ai-powered-gst-compliance-error-reduction.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/ai-powered-gst-compliance-error-reduction"
+    },
+    {
+      "keyword": "irp integration guide freight billing",
+      "filename": "irp-integration-guide-freight-billing.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/irp-integration-guide-freight-billing"
+    },
+    {
+      "keyword": "hrms payroll gst automation smes",
+      "filename": "hrms-payroll-gst-automation-smes.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/hrms-payroll-gst-automation-smes"
+    },
+    {
+      "keyword": "delivery challan gst compliance guide",
+      "filename": "delivery-challan-gst-compliance-guide.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/delivery-challan-gst-compliance-guide"
+    },
+    {
+      "keyword": "automated invoice reminders payment acceleration",
+      "filename": "automated-invoice-reminders-payment-acceleration.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/automated-invoice-reminders-payment-acceleration"
+    },
+    {
+      "keyword": "gstr 1 filing made easy",
+      "filename": "gstr-1-filing-made-easy.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/gstr-1-filing-made-easy"
+    },
+    {
+      "keyword": "e invoicing api integration india guide",
+      "filename": "e-invoicing-api-integration-india-guide.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/e-invoicing-api-integration-india-guide"
+    },
+    {
+      "keyword": "2026 gst billing software comparison guide",
+      "filename": "2026-gst-billing-software-comparison-guide.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/2026-gst-billing-software-comparison-guide"
+    },
+    {
+      "keyword": "streamline invoice inventory management",
+      "filename": "streamline-invoice-inventory-management.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/streamline-invoice-inventory-management"
+    },
+    {
+      "keyword": "auto fill hsn sac gst invoicing",
+      "filename": "auto-fill-hsn-sac-gst-invoicing.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/auto-fill-hsn-sac-gst-invoicing"
+    },
+    {
+      "keyword": "automated tax compliance for small businesses",
+      "filename": "automated-tax-compliance-for-small-businesses.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/automated-tax-compliance-for-small-businesses"
+    },
+    {
+      "keyword": "whatsapp invoice sharing indian smbs",
+      "filename": "whatsapp-invoice-sharing-indian-smbs.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/whatsapp-invoice-sharing-indian-smbs"
+    },
+    {
+      "keyword": "smart billing inventory indian retail",
+      "filename": "smart-billing-inventory-indian-retail.json",
+      "rank": -1,
+      "url": "https://www.invohydra.com/blog/smart-billing-inventory-indian-retail"
     }
   ]
 }
